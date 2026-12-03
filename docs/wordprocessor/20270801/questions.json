@@ -1,0 +1,907 @@
+{
+  "exam_id": "20270801",
+  "source_file": "워드프로세서1급20270801(교사용).pdf",
+  "source_note": "제공된 교사용 파일의 정답 표시 기준. 자동 추출본이며 원본 대조와 해설 검토가 필요함.",
+  "questions": [
+    {
+      "number": 1,
+      "subject": 1,
+      "question": "여러 쪽으로 된 최종 문서를 관리하는 방법으로 적절하지 않 은 것은?",
+      "choices": [
+        "중간 쪽을 승인 없이 교체해도 이력을 남기지 않음",
+        "쪽의 순서와 누락 여부 확인",
+        "첨부자료와 본문의 대응 확인",
+        "승인 이후 변경 이력 관리"
+      ],
+      "answer": 1,
+      "explanation": null,
+      "needs_image": false,
+      "review_status": "needs_review"
+    },
+    {
+      "number": 2,
+      "subject": 1,
+      "question": "다음 중 문서 작성시 사용되는 글꼴에 대한 설명으로 옳지 않은 것은?",
+      "choices": [
+        "비트맵은 확대 시 계단 현상이 나타날 수 있다.",
+        "TrueType은 고정 점 배열만으로 표현되는 비트맵 글꼴이 다.",
+        "앱에서 지원하는 설치 글꼴을 사용할 수 있다.",
+        "벡터 표현은 선과 곡선 등의 정보를 이용한다."
+      ],
+      "answer": 2,
+      "explanation": null,
+      "needs_image": false,
+      "review_status": "needs_review"
+    },
+    {
+      "number": 3,
+      "subject": 1,
+      "question": "보고서를 검토하는 태도로 적절하지 않은 것은?",
+      "choices": [
+        "사실과 수치를 근거와 대조한다.",
+        "문장의 뜻과 논리 흐름을 확인한다.",
+        "쪽 모양만 맞으면 사실 오류는 확인하지 않는다.",
+        "누락 자료와 첨부파일을 확인한다."
+      ],
+      "answer": 3,
+      "explanation": null,
+      "needs_image": false,
+      "review_status": "needs_review"
+    },
+    {
+      "number": 4,
+      "subject": 1,
+      "question": "그림 번호와 설명을 붙이고 본문에서 해당 번호를 참조하려 한다. 가장 적절한 기능은?",
+      "choices": [
+        "자간과장평만",
+        "인쇄 부수 설정",
+        "캡션과 상호 참조",
+        "맞춤법 사전 삭제"
+      ],
+      "answer": 3,
+      "explanation": null,
+      "needs_image": true,
+      "review_status": "needs_review"
+    },
+    {
+      "number": 5,
+      "subject": 1,
+      "question": "그림의 설정 중 문단 첫 줄의 사용 가능 폭이 가장 짧은 것 은? 기준 폭은 같고 단위는 mm이며 내어쓰기는 첫 줄을 왼 쪽으로 옮긴다.",
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 4,
+      "explanation": null,
+      "needs_image": true,
+      "review_status": "needs_review"
+    },
+    {
+      "number": 6,
+      "subject": 1,
+      "question": "같은 제목 스타일을 사용한 여러 부분의 글자 크기를 일관되 게 바꾸려 한다. 적절한 방법은?",
+      "choices": [
+        "해당 스타일의 정의를 수정하고 적용 상태를 확인한다.",
+        "문서의 확장명만 바꾼다.",
+        "모든 제목의 글자를 먼저 삭제한다.",
+        "원본과 관계없이 이미지로 덮는다."
+      ],
+      "answer": 1,
+      "explanation": null,
+      "needs_image": false,
+      "review_status": "needs_review"
+    },
+    {
+      "number": 7,
+      "subject": 1,
+      "question": "그림의 조건에서 문자열 본문 저장에 필요한 크기는?",
+      "choices": [
+        "12바이트",
+        "6바이트",
+        "9바이트",
+        "16바이트"
+      ],
+      "answer": 1,
+      "explanation": null,
+      "needs_image": true,
+      "review_status": "needs_review"
+    },
+    {
+      "number": 8,
+      "subject": 1,
+      "question": "전자문서 발송 후 반송 안내를 받았다. 적절한 대응은?",
+      "choices": [
+        "반송 원인과 수신처를 확인하고 필요한 재처리를 한다.",
+        "발송했으므로 접수되었다고 무조건 기록한다.",
+        "수신처를 확인하지 않고 다른기관에 임의로 보낸다.",
+        "원본과 오류 이력을 모두 즉시 숨긴다."
+      ],
+      "answer": 1,
+      "explanation": null,
+      "needs_image": false,
+      "review_status": "needs_review"
+    },
+    {
+      "number": 9,
+      "subject": 1,
+      "question": "문서의 화면 확대 배율만 높였을 때의 일반적인 결과는?",
+      "choices": [
+        "삽입한 그림의 원본 픽셀이 반드시 늘어난다.",
+        "화면에서 보이는 크기가 달라지며 원본 그림 픽셀 수가 자동 증가하는 것은 아니다.",
+        "문서의 글자 수가 자동 증가한다.",
+        "용지의 물리적 크기가 바뀐다."
+      ],
+      "answer": 2,
+      "explanation": null,
+      "needs_image": false,
+      "review_status": "needs_review"
+    },
+    {
+      "number": 10,
+      "subject": 1,
+      "question": "다음 중 스풀링(Spooling)에 대한 설명으로 옳지 않은 것 은?",
+      "choices": [
+        "프린터 엔진의 물리적 최대 속도를 반드시 높인다.",
+        "인쇄 데이터를 저장·대기시켜 처리한다.",
+        "인쇄 중 다른 문서 작업을 도울 수 있다.",
+        "CPU의 대기 부담을 줄이는 데 도움이 될 수 있다."
+      ],
+      "answer": 1,
+      "explanation": null,
+      "needs_image": false,
+      "review_status": "needs_review"
+    },
+    {
+      "number": 11,
+      "subject": 1,
+      "question": "영문“AV”의 두 글자 사이 간격을 미세하게 조절하려 한다. 관련 기능은?",
+      "choices": [
+        "템플릿",
+        "워드 랩",
+        "메일 머지",
+        "커닝"
+      ],
+      "answer": 4,
+      "explanation": null,
+      "needs_image": false,
+      "review_status": "needs_review"
+    },
+    {
+      "number": 12,
+      "subject": 1,
+      "question": "다음 중 탭(Tab)에 대한 설명으로 옳지 않은 것은?",
+      "choices": [
+        "탭 정지 위치를 관리할 수 있다.",
+        "정렬 방식이 다른 탭을 사용할 수 있다.",
+        "탭은 언제나 문단 전체의 정렬 방식과 완전히 같은 설정 이다.",
+        "일정한 위치에 항목을 배치할 수 있다."
+      ],
+      "answer": 3,
+      "explanation": null,
+      "needs_image": false,
+      "review_status": "needs_review"
+    },
+    {
+      "number": 13,
+      "subject": 1,
+      "question": "다음 중 워드프로세서의 용어에 대한 설명으로 옳지 않은 것은?",
+      "choices": [
+        "상용구는 자주 쓰는 문자열 등의 재사용에 활용한다.",
+        "자동 반복은 키를 누른 상태에서 반복 입력되는 동작과 관련된다.",
+        "미주는 언제나 각 쪽의 맨 위에 반복되는 회사 이름만을 뜻한다.",
+        "기본값은 사용자가 별도 지정하지 않았을 때 적용되는 값이다."
+      ],
+      "answer": 3,
+      "explanation": null,
+      "needs_image": false,
+      "review_status": "needs_review"
+    },
+    {
+      "number": 14,
+      "subject": 1,
+      "question": "클라우드 문서를 외부 검토자에게 읽기만 허용하려 한다. 가장 적절한 설정은?",
+      "choices": [
+        "모든 사용자에게 소유자 권한 공개",
+        "검토 대상과 무관한 모든 파일 공개",
+        "해당 대상에게 보기 권한 부여",
+        "권한 점검을 생략하고 링크를 무조건 게시"
+      ],
+      "answer": 3,
+      "explanation": null,
+      "needs_image": false,
+      "review_status": "needs_review"
+    },
+    {
+      "number": 15,
+      "subject": 1,
+      "question": "첫 줄만 나머지 줄보다 오른쪽에서 시작하게 하는 문단 기 능은?",
+      "choices": [
+        "내어쓰기",
+        "오른쪽 정렬",
+        "첫 줄 들여쓰기",
+        "쪽 여백"
+      ],
+      "answer": 3,
+      "explanation": null,
+      "needs_image": false,
+      "review_status": "needs_review"
+    },
+    {
+      "number": 16,
+      "subject": 1,
+      "question": "기본 글자 서식을 포함하여 다른 워드프로세서와 문서를 교 환할 때 TXT보다 적절한 형식은?",
+      "choices": [
+        "RTF",
+        "CSV",
+        "EXE",
+        "일반 TXT"
+      ],
+      "answer": 1,
+      "explanation": null,
+      "needs_image": false,
+      "review_status": "needs_review"
+    },
+    {
+      "number": 17,
+      "subject": 1,
+      "question": "다음 중 저장 기능에 대하여 설명한 것으로 옳지 않은 것 은?",
+      "choices": [
+        "저장은 편집한 내용을 파일로 기록하는 작업이다.",
+        "저장 형식에 따라 확장명이 다를 수 있다.",
+        "일반 텍스트는 지원되는 텍스트 도구로 편집할 수 있다.",
+        "어떤 문서 앱도 하나의 기본 형식으로만 저장할 수 있 다."
+      ],
+      "answer": 4,
+      "explanation": null,
+      "needs_image": false,
+      "review_status": "needs_review"
+    },
+    {
+      "number": 18,
+      "subject": 1,
+      "question": "Excel에서 만든 개체를 Word 문서에 연결하거나 포함하여 삽입하려 한다. 관련 기능은?",
+      "choices": [
+        "메일 머지만",
+        "OLE 개체 삽입",
+        "맞춤법 자동 고침",
+        "문자 장평"
+      ],
+      "answer": 2,
+      "explanation": null,
+      "needs_image": false,
+      "review_status": "needs_review"
+    },
+    {
+      "number": 19,
+      "subject": 1,
+      "question": "보고서에 빠진 설명 문장을 한 줄 추가하려 한다. 가장 적 절한 교정 지시는?",
+      "choices": [
+        "문장 삽입",
+        "문장 삭제",
+        "글자 사이 붙이기",
+        "문단 합치기"
+      ],
+      "answer": 1,
+      "explanation": null,
+      "needs_image": false,
+      "review_status": "needs_review"
+    },
+    {
+      "number": 20,
+      "subject": 1,
+      "question": "“결과 및 원인”을“원인 및 결과”로 고치려 한다. 가장 관련 이 깊은 교정 지시는?",
+      "choices": [
+        "줄 간격 넓히기",
+        "문단 합치기",
+        "자리 바꾸기",
+        "모든 글자 삭제"
+      ],
+      "answer": 3,
+      "explanation": null,
+      "needs_image": false,
+      "review_status": "needs_review"
+    },
+    {
+      "number": 21,
+      "subject": 2,
+      "question": "인터넷 연결을 다른 장치와 공유할 때 적절한 설명은?",
+      "choices": [
+        "인터넷 연결을 공유하면 접속 장치의 보안 검사는 모두 불필요해진다.",
+        "어떤 네트워크든 주소 설정과 관계없이 공유가 자동으로 완성된다.",
+        "공유 호스트가 꺼져도 다른 경로 없이 같은 연결을 계속 사용할 수 있다.",
+        "권한·주소 설정·보안과 지원 조건을 확인한다."
+      ],
+      "answer": 4,
+      "explanation": null,
+      "needs_image": false,
+      "review_status": "needs_review"
+    },
+    {
+      "number": 22,
+      "subject": 2,
+      "question": "여러 구성 파일이 필요한 프로그램을 ZIP에서 실행하려 한 다. 가장 적절한 방법은?",
+      "choices": [
+        "압축 안에서 실행하면 요구되는 접근 권한을 모두 우회 할 수 있다.",
+        "출처와 실행 조건을 확인하고 필요하면 전체를 적절히 추출한다.",
+        "ZIP의 확장명을 EXE로 바꾸면 모든 구성 파일이 자동 설치된다.",
+        "실행 파일 한 개만 꺼내면 다른 구성 파일은 언제나 필 요 없다."
+      ],
+      "answer": 2,
+      "explanation": null,
+      "needs_image": false,
+      "review_status": "needs_review"
+    },
+    {
+      "number": 23,
+      "subject": 2,
+      "question": "일반 TXT로 저장할 때의 설명으로 적절하지 않은 것은?",
+      "choices": [
+        "OLE 개체가 모든 앱에서 원래 편집 기능 그대로 보존된 다.",
+        "실제 저장된 내용을 다시 확인할 수 있다.",
+        "문자 인코딩을 확인한다.",
+        "문서의 풍부한 서식이 그대로 보존된다고 가정하지 않는 다."
+      ],
+      "answer": 1,
+      "explanation": null,
+      "needs_image": false,
+      "review_status": "needs_review"
+    },
+    {
+      "number": 24,
+      "subject": 2,
+      "question": "파일 탐색기의 키와 기능이 올바르게 연결된 것은?",
+      "choices": [
+        "Alt+Enter: 상위 폴더로 이동",
+        "F5: 선택 항목 속성 열기",
+        "Alt+위쪽 화살표: 현재 폴더 새로 고침",
+        "F2: 선택 항목의 이름 변경"
+      ],
+      "answer": 4,
+      "explanation": null,
+      "needs_image": false,
+      "review_status": "needs_review"
+    },
+    {
+      "number": 25,
+      "subject": 2,
+      "question": "“마지막 페이지까지 스풀한 후 인쇄 시작”이라는 지원 옵션 의 의미는?",
+      "choices": [
+        "첫 페이지의 스풀 처리가 끝나면 나머지 페이지와 관계 없이 바로 시작한다.",
+        "프린터가 문서 전체를 실제 출력한 뒤 대기열에 등록한 다.",
+        "문서 전체의 스풀 처리가 끝난 뒤 인쇄를 시작한다.",
+        "마지막 페이지 한 장만 인쇄 대상으로 남긴다."
+      ],
+      "answer": 3,
+      "explanation": null,
+      "needs_image": false,
+      "review_status": "needs_review"
+    },
+    {
+      "number": 26,
+      "subject": 2,
+      "question": "휴지통 안에 보관된 실행 파일을 다시 사용하려 한다. 적절 한 설명은?",
+      "choices": [
+        "휴지통 안의 실행 파일은 보안 검사를 면제받은 것으로 본다.",
+        "필요성과 안전성을 확인하여 복원한 뒤 이용한다.",
+        "휴지통에 있는 실행 파일의 이름만 바꾸면 삭제 전 위치 로 자동 이동한다.",
+        "파일을 복원하면 이전의 모든 프로그램 설치 정보까지 항상 복구된다."
+      ],
+      "answer": 2,
+      "explanation": null,
+      "needs_image": false,
+      "review_status": "needs_review"
+    },
+    {
+      "number": 27,
+      "subject": 2,
+      "question": "Word 문서의 연결된 개체에 대한 설명으로 옳지 않은 것 은?",
+      "choices": [
+        "연결된 개체는 원본 경로와의 관계를 가진다.",
+        "연결 설정과 업데이트 여부를 확인한다.",
+        "원본이 바뀌면 항상 개체를 새로 삽입해야만 한다.",
+        "원본 이동이나 접근 제한으로 연결이 끊길 수 있다."
+      ],
+      "answer": 3,
+      "explanation": null,
+      "needs_image": false,
+      "review_status": "needs_review"
+    },
+    {
+      "number": 28,
+      "subject": 2,
+      "question": "Windows 안전 모드의 목적을 바르게 설명한 것은?",
+      "choices": [
+        "저장장치의 모든 파일을 백업 없이 새로 포맷한다.",
+        "제한된 환경으로 시작하여 문제 진단을 돕는다.",
+        "설치한 모든 앱과 장치 서비스를 평소와 똑같이 실행하 여 부하를 높인다.",
+        "모든 사용자 문서를 이전 저장 시점으로 자동 복구한다."
+      ],
+      "answer": 2,
+      "explanation": null,
+      "needs_image": false,
+      "review_status": "needs_review"
+    },
+    {
+      "number": 29,
+      "subject": 2,
+      "question": "파일 시스템을 변경하려 한다. 적절한 방법은?",
+      "choices": [
+        "사용 공간이 충분하면 변환 방식과 장치 상태를 확인할 필요가 없다.",
+        "어떤 변환 절차든 파일과 권한이 예외 없이 그대로 보존 된다.",
+        "파일 시스템 이름만 바꾸면 실제 형식도 변환된다.",
+        "지원 절차와 데이터 손실 위험을 확인하고 백업한다."
+      ],
+      "answer": 4,
+      "explanation": null,
+      "needs_image": false,
+      "review_status": "needs_review"
+    },
+    {
+      "number": 30,
+      "subject": 2,
+      "question": "공유 대상 PC가 꺼진 네트워크 드라이브에 대한 설명으로 적절한 것은?",
+      "choices": [
+        "네트워크 드라이브를 만들면 원본 폴더가 전부 로컬에 복제된다.",
+        "대상 PC가 꺼지면 접속자의 로컬 문서도 함께 삭제된다.",
+        "공유 대상과 연결 상태에 따라 접근이 제한될 수 있다.",
+        "드라이브 문자를 부여하면 공유 대상 PC와 관계없이 항 상 접속된다."
+      ],
+      "answer": 3,
+      "explanation": null,
+      "needs_image": false,
+      "review_status": "needs_review"
+    },
+    {
+      "number": 31,
+      "subject": 2,
+      "question": "문서에서 사용한 글꼴이 다른 PC에서 다르게 보인다. 적절 한 점검은?",
+      "choices": [
+        "글꼴 파일의 이름을 바꾸면 어떤 앱에서도 원래 글꼴로 인식한다.",
+        "글꼴 설치·대체·포함 가능 여부와 앱 지원을 확인한다.",
+        "다른 PC의 화면 배율만 같게 하면 글꼴 대체 문제도 모 두 해결된다.",
+        "문서 파일 이름이 같으면 글꼴 설치 상태도 반드시 같 다."
+      ],
+      "answer": 2,
+      "explanation": null,
+      "needs_image": false,
+      "review_status": "needs_review"
+    },
+    {
+      "number": 32,
+      "subject": 2,
+      "question": "키보드에 없는 기호를 문서에 입력하려 한다. 적절한 방법 은?",
+      "choices": [
+        "키보드 반복 속도를 높이면 없는 기호도 자동으로 생성 된다.",
+        "문자 인코딩을 바꾸면 입력 위치에 원하는 기호가 자동 삽입된다.",
+        "일반 텍스트 문서에는 키보드에 직접 없는 기호를 입력 할 수 없다.",
+        "문자표나 앱의 기호 삽입 기능을 확인한다."
+      ],
+      "answer": 4,
+      "explanation": null,
+      "needs_image": false,
+      "review_status": "needs_review"
+    },
+    {
+      "number": 33,
+      "subject": 2,
+      "question": "네트워크 구성 요소의 설명으로 잘못된 것은?",
+      "choices": [
+        "프로토콜은 통신 규약이다.",
+        "어댑터는 문자 코드만을 뜻하는 소프트웨어 용어이다.",
+        "공유 서비스는 네트워크 자원을 제공하는 데 관련된다.",
+        "클라이언트는 제공되는 네트워크 자원을 이용하는 역할 과 관련된다."
+      ],
+      "answer": 2,
+      "explanation": null,
+      "needs_image": false,
+      "review_status": "needs_review"
+    },
+    {
+      "number": 34,
+      "subject": 2,
+      "question": "파일 탐색기에서 파일을 다른 드라이브의 폴더로 드래그하 여 이동을 명시하려 한다. 누를 키는?",
+      "choices": [
+        "Ctrl+Shift",
+        "Shift",
+        "Ctrl",
+        "Alt"
+      ],
+      "answer": 2,
+      "explanation": null,
+      "needs_image": false,
+      "review_status": "needs_review"
+    },
+    {
+      "number": 35,
+      "subject": 2,
+      "question": "파일 탐색기에서 폴더를 열 때 같은 창을 쓸지 새 창을 쓸 지 조절하려 한다. 관련 설정은?",
+      "choices": [
+        "숨김 파일·폴더 표시",
+        "파일 이름 확장명 표시",
+        "미리 보기 창 표시",
+        "폴더 찾아보기 동작"
+      ],
+      "answer": 4,
+      "explanation": null,
+      "needs_image": false,
+      "review_status": "needs_review"
+    },
+    {
+      "number": 36,
+      "subject": 2,
+      "question": "작업 표시줄의 앱 고정과 바탕 화면 파일 아이콘 정렬에 대 한 설명으로 옳은 것은?",
+      "choices": [
+        "두 작업 모두 원본 파일을 작업 표시줄의 저장 폴더로 이동한다.",
+        "서로 다른 위치의 배치를 관리하는 기능이다.",
+        "작업 표시줄에 고정하면 바탕 화면 파일이 자동으로 이 름순 정렬된다.",
+        "바탕 화면 아이콘 정렬을 바꾸면 시작 앱 실행 설정도 변경된다."
+      ],
+      "answer": 2,
+      "explanation": null,
+      "needs_image": false,
+      "review_status": "needs_review"
+    },
+    {
+      "number": 37,
+      "subject": 2,
+      "question": "Windows 사용자 문서 폴더의 실제 경로를 확인하는 방법으 로 적절한 것은?",
+      "choices": [
+        "현재 사용자와 폴더 위치·동기화 설정을 확인한다.",
+        "문서 폴더의 표시 이름만 같으면 모든 PC에서 실제 경 로도 같다.",
+        "사용자 계정이 달라도 문서 폴더는 항상 같은 디렉토리 하나를 공유한다.",
+        "바로 가기를 만들면 문서 폴더의 실제 경로도 그 위치로 변경된다."
+      ],
+      "answer": 1,
+      "explanation": null,
+      "needs_image": false,
+      "review_status": "needs_review"
+    },
+    {
+      "number": 38,
+      "subject": 2,
+      "question": "레지스트리에 대한 설명으로 옳지 않은 것은?",
+      "choices": [
+        "어떤 항목을 실수로 지워도 언제나 완벽히 자동 복구된 다.",
+        "운영체제와 앱의 구성 정보가 포함된다.",
+        "잘못 변경하면 시스템이나 앱에 영향이 생길 수 있다.",
+        "필요한 변경인지와 복구 방법을 확인한다."
+      ],
+      "answer": 1,
+      "explanation": null,
+      "needs_image": false,
+      "review_status": "needs_review"
+    },
+    {
+      "number": 39,
+      "subject": 2,
+      "question": "표준 사용자의 권한을 설명한 것으로 옳은 것은?",
+      "choices": [
+        "관리자 권한이 필요한 작업에는 제한이 있을 수 있다.",
+        "표준 사용자 계정은 자신의 허용된 문서도 열 수 없다.",
+        "다른 모든 사용자의 암호와 접근 권한을 제한 없이 바꿀 수 있다.",
+        "표준 사용자로 실행하면 모든 프로그램의 보안 검사를 생략한다."
+      ],
+      "answer": 1,
+      "explanation": null,
+      "needs_image": false,
+      "review_status": "needs_review"
+    },
+    {
+      "number": 40,
+      "subject": 2,
+      "question": "Shift·Ctrl·Alt를 동시에 누르기 어려운 사용자를 돕는 기능 은?",
+      "choices": [
+        "고정 키",
+        "마우스 키",
+        "토글 키",
+        "필터 키"
+      ],
+      "answer": 1,
+      "explanation": null,
+      "needs_image": false,
+      "review_status": "needs_review"
+    },
+    {
+      "number": 41,
+      "subject": 3,
+      "question": "다음 중 CPU가 사용하는 명령어가 주소지정 방식이 아닌 것은?",
+      "choices": [
+        "상용 주소지정 방식",
+        "직접 주소지정 방식",
+        "묵시적 주소지정 방식",
+        "레지스터 주소지정 방식"
+      ],
+      "answer": 1,
+      "explanation": null,
+      "needs_image": false,
+      "review_status": "needs_review"
+    },
+    {
+      "number": 42,
+      "subject": 3,
+      "question": "다음 중 웹 문서 관련 표준과 거리가 먼 것은?",
+      "choices": [
+        "APL",
+        "SGML",
+        "XML",
+        "HTML"
+      ],
+      "answer": 1,
+      "explanation": null,
+      "needs_image": false,
+      "review_status": "needs_review"
+    },
+    {
+      "number": 43,
+      "subject": 3,
+      "question": "다음 중에서 컴퓨터를 네트워크로 연결하기 위해 사용하는 인터네트워킹 기기가 아닌 것은?",
+      "choices": [
+        "리피터(Repeater)",
+        "라우터(Router)",
+        "디코더(Decoder)",
+        "브리지(Bridge)"
+      ],
+      "answer": 3,
+      "explanation": null,
+      "needs_image": false,
+      "review_status": "needs_review"
+    },
+    {
+      "number": 44,
+      "subject": 3,
+      "question": "CD-ROM의 1배속을 150KB/s로 정한다. 24배속에서 10MB 전송에 걸리는 시간은? 단, 1MB=1000KB이고 부가 시간은 제외한다.",
+      "choices": [
+        "약1초",
+        "약5초",
+        "약10초",
+        "약3초"
+      ],
+      "answer": 4,
+      "explanation": null,
+      "needs_image": false,
+      "review_status": "needs_review"
+    },
+    {
+      "number": 45,
+      "subject": 3,
+      "question": "운영체제의 자원 관리에 해당하는 것은?",
+      "choices": [
+        "모든 물리적 장치를 직접 수리",
+        "프로세스의 CPU 사용 배분",
+        "사용자 대신 보고서의 주장 결정",
+        "저장장치의 실제 용량 증가"
+      ],
+      "answer": 2,
+      "explanation": null,
+      "needs_image": false,
+      "review_status": "needs_review"
+    },
+    {
+      "number": 46,
+      "subject": 3,
+      "question": "공개 키 암호에 대한 설명으로 옳지 않은 것은?",
+      "choices": [
+        "공개 키와 개인 키를 사용한다.",
+        "모든 조건에서 대칭 키 암호보다 항상 빠르다.",
+        "암호화와 복호화에 다른 키를 쓰는 방식과 관련된다.",
+        "RSA가 대표적인 예이다."
+      ],
+      "answer": 2,
+      "explanation": null,
+      "needs_image": false,
+      "review_status": "needs_review"
+    },
+    {
+      "number": 47,
+      "subject": 3,
+      "question": "프로토콜에 대한 설명으로 옳지 않은 것은?",
+      "choices": [
+        "무엇을 어떻게 통신할지 정한 규약이다.",
+        "구문·의미·타이밍 등의 요소를 다룬다.",
+        "통신 상대 간의 호환이 중요하다.",
+        "회사마다 호환되지 않는 규칙을 임의로 쓰면 인터넷이 항상 더 효율적이다."
+      ],
+      "answer": 4,
+      "explanation": null,
+      "needs_image": false,
+      "review_status": "needs_review"
+    },
+    {
+      "number": 48,
+      "subject": 3,
+      "question": "비트맵 표현에 대한 설명으로 옳지 않은 것은?",
+      "choices": [
+        "픽셀 단위로 표현한다.",
+        "해상도와 색 깊이가 영향을 줄 수 있다.",
+        "어떤 그림이든 벡터보다 항상 용량이 작다.",
+        "BMP·JPEG 등의 형식이 있다."
+      ],
+      "answer": 3,
+      "explanation": null,
+      "needs_image": false,
+      "review_status": "needs_review"
+    },
+    {
+      "number": 49,
+      "subject": 3,
+      "question": "반송파의 진폭을 바꾸어 디지털 정보를 실어 보내는 방식 은?",
+      "choices": [
+        "FSK",
+        "PSK",
+        "오류 검출",
+        "ASK"
+      ],
+      "answer": 4,
+      "explanation": null,
+      "needs_image": false,
+      "review_status": "needs_review"
+    },
+    {
+      "number": 50,
+      "subject": 3,
+      "question": "웹 문서의 구조를 표현하는 마크업 언어는?",
+      "choices": [
+        "HTML",
+        "SQL",
+        "어셈블리어",
+        "기계어"
+      ],
+      "answer": 1,
+      "explanation": null,
+      "needs_image": false,
+      "review_status": "needs_review"
+    },
+    {
+      "number": 51,
+      "subject": 3,
+      "question": "그림의 (가)와 (나)에 해당하는 기능을 순서대로 연결한 것 은?",
+      "choices": [
+        "복호화·부호화",
+        "부호화·복호화",
+        "복호화·복호화",
+        "부호화·부호화"
+      ],
+      "answer": 2,
+      "explanation": null,
+      "needs_image": true,
+      "review_status": "needs_review"
+    },
+    {
+      "number": 52,
+      "subject": 3,
+      "question": "전통적인 단일 CPU 구조에서 CPU가 접근할 메모리 위치 정보를 보내는 버스는?",
+      "choices": [
+        "데이터 버스",
+        "제어 버스",
+        "주소 버스",
+        "오디오 버스"
+      ],
+      "answer": 3,
+      "explanation": null,
+      "needs_image": false,
+      "review_status": "needs_review"
+    },
+    {
+      "number": 53,
+      "subject": 3,
+      "question": "컴퓨터 분류에 대한 설명으로 옳지 않은 것은?",
+      "choices": [
+        "용도와 처리 방식 등 여러 기준으로 분류한다.",
+        "슈퍼컴퓨터는 모두 개인용 마이크로컴퓨터의 하위 종류 일 뿐이다.",
+        "과학 계산에 고성능 시스템을 활용할 수 있다.",
+        "장치의 실제 성능과 사용 목적을 함께 확인한다."
+      ],
+      "answer": 2,
+      "explanation": null,
+      "needs_image": false,
+      "review_status": "needs_review"
+    },
+    {
+      "number": 54,
+      "subject": 3,
+      "question": "라운드로빈(Round Robin) 스케줄링(Scheduling) 기법에서 시간 할당량(Time Slice, Time Quantum)을 아주 크게 하면 다음 중 어느 스케줄링 기법과 동일하게 되는가?",
+      "choices": [
+        "LIFO(Last In First Out)",
+        "SRT(Shortest Remaining Time First)",
+        "FCFS(First Come First Served)",
+        "SJF(Shortest Job First)"
+      ],
+      "answer": 3,
+      "explanation": null,
+      "needs_image": false,
+      "review_status": "needs_review"
+    },
+    {
+      "number": 55,
+      "subject": 3,
+      "question": "보안 위협에 대한 설명으로 옳지 않은 것은?",
+      "choices": [
+        "웜은 스스로 확산할 수 있는 악성코드이다.",
+        "백도어는 정상적인 접근 통제를 우회하는 통로와 관련된 다.",
+        "스니핑은 통신 자료를 엿보는 행위와 관련된다.",
+        "스푸핑은 언제나 정상 프로그램으로 위장한 트로이목마 와 완전히 같다."
+      ],
+      "answer": 4,
+      "explanation": null,
+      "needs_image": false,
+      "review_status": "needs_review"
+    },
+    {
+      "number": 56,
+      "subject": 3,
+      "question": "저장 프로그램 방식에 대한 설명으로 옳지 않은 것은?",
+      "choices": [
+        "명령을 기억장치에 저장하여 실행한다.",
+        "프로그램과 자료를 기억장치에서 다룬다.",
+        "분기나 반복 등의 실행 구조를 구성할 수 있다.",
+        "UNIVAC이 모든 의미에서 최초의 저장 프로그램 컴퓨터 이다."
+      ],
+      "answer": 4,
+      "explanation": null,
+      "needs_image": false,
+      "review_status": "needs_review"
+    },
+    {
+      "number": 57,
+      "subject": 3,
+      "question": "문서 앱 하나만 멈췄다. 우선 대응으로 적절한 것은?",
+      "choices": [
+        "모든 펌웨어 설정을 임의로 변경한다.",
+        "저장장치를 무작위로 포맷한다.",
+        "앱과 작업 상태·저장 여부를 확인하고 필요한 종료·복구 를 검토한다.",
+        "전원이 연결된 부품을 바로 분리한다."
+      ],
+      "answer": 3,
+      "explanation": null,
+      "needs_image": false,
+      "review_status": "needs_review"
+    },
+    {
+      "number": 58,
+      "subject": 3,
+      "question": "작업 제출 후 해당 작업의 완료까지 걸린 시간을 나타내는 지표는?",
+      "choices": [
+        "CPU의 물리적 코어 수",
+        "응답 시작까지의 시간",
+        "색 깊이",
+        "반환 시간"
+      ],
+      "answer": 4,
+      "explanation": null,
+      "needs_image": false,
+      "review_status": "needs_review"
+    },
+    {
+      "number": 59,
+      "subject": 3,
+      "question": "USB 연결에 대한 설명으로 옳은 것은?",
+      "choices": [
+        "단자 모양만 같으면 모든 성능이 반드시 같다.",
+        "어떤 USB 장치도 드라이버가 필요 없다.",
+        "USB 저장장치를 기록 중 뽑아도 항상 안전하다.",
+        "단자와 규격이 제공하는 속도·전력·기능을 확인한다."
+      ],
+      "answer": 4,
+      "explanation": null,
+      "needs_image": false,
+      "review_status": "needs_review"
+    },
+    {
+      "number": 60,
+      "subject": 3,
+      "question": "오랫동안 쓰지 않던 PC가 정상 부팅되지 않는다. 적절한 대 응은?",
+      "choices": [
+        "사용하지 않은 기간만 보고 특정 구형 부팅 옵션으로 반 드시 해결된다고 단정한다.",
+        "오류 상태와 장치·부팅 설정을 확인하고 지원되는 복구 절차를 검토한다.",
+        "자료 보존 확인 없이 모든 장치를 포맷한다.",
+        "모니터 밝기만 바꾸면 모든 부팅 오류가 수리된다."
+      ],
+      "answer": 2,
+      "explanation": null,
+      "needs_image": false,
+      "review_status": "needs_review"
+    }
+  ]
+}
