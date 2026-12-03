@@ -1,0 +1,907 @@
+{
+  "exam_id": "20271201",
+  "source_file": "워드프로세서1급20271201(교사용).pdf",
+  "source_note": "제공된 파일명과 정답 표기 기준. 문제 내용·해설은 원본 대조 필요. 그림 문항은 원본 이미지 필요.",
+  "questions": [
+    {
+      "number": 1,
+      "subject": 1,
+      "question": "본문을 직접 바꾸지 않고 작성자에게 검토 의견을 전달하려 한다. 적절한 기능은?",
+      "choices": [
+        "페이지 방향",
+        "인쇄 부수",
+        "단어 수만 세기",
+        "메모"
+      ],
+      "answer": 4,
+      "explanation": "메모는 본문을 수정하지 않고 검토 의견을 남기는 기능이다.",
+      "needs_image": false,
+      "review_status": "needs_review"
+    },
+    {
+      "number": 2,
+      "subject": 1,
+      "question": "문단 스타일을 일관되게 적용할 때 가장 관련이 깊은 대상 은?",
+      "choices": [
+        "디스크의 물리적 용량",
+        "네트워크 전압",
+        "글자와 문단 서식",
+        "프린터의 기계적 급지 속도"
+      ],
+      "answer": 3,
+      "explanation": "스타일은 글자와 문단 서식의 조합을 일관되게 적용한다.",
+      "needs_image": false,
+      "review_status": "needs_review"
+    },
+    {
+      "number": 3,
+      "subject": 1,
+      "question": "본문의 제목과 쪽 위치가 달라져 자동 목차를 최신 상태로 맞추려 한다. 적절한 작업은?",
+      "choices": [
+        "파일 확장자 삭제",
+        "목차 갱신",
+        "프린터 제거",
+        "문서의 모든 제목 삭제"
+      ],
+      "answer": 2,
+      "explanation": "자동 목차를 갱신하면 변경된 제목과 쪽 번호를 반영한다.",
+      "needs_image": false,
+      "review_status": "needs_review"
+    },
+    {
+      "number": 4,
+      "subject": 1,
+      "question": "보고서의 계층적 항목 번호를 관리하는 방법으로 옳은 것은?",
+      "choices": [
+        "모든 수준을 구별 없이 임의로 섞는다.",
+        "같은 수준의 표기와 상하위 관계를 일관되게 한다.",
+        "항목이 바뀌어도 본문과의 대응을 확인하지 않는다.",
+        "번호가 있으면 내용의 논리는 검토하지 않는다."
+      ],
+      "answer": 2,
+      "explanation": "수준별 번호 형식과 계층 관계를 일관되게 유지해야 한다.",
+      "needs_image": false,
+      "review_status": "needs_review"
+    },
+    {
+      "number": 5,
+      "subject": 1,
+      "question": "다음 중 워드프로세서의 용어에 대한 설명으로 옳지 않은 것 은?",
+      "choices": [
+        "양쪽 맞춤은 줄의 양 끝 배치와 관련된다.",
+        "기능 키는 반드시 두 개 이상의 키 조합만을 뜻한다.",
+        "정렬은 기준에 따라 항목을 재배열한다.",
+        "폴더는 관련 파일 등의 관리에 이용한다."
+      ],
+      "answer": 2,
+      "explanation": "기능 키는 F1처럼 단독으로도 사용할 수 있다.",
+      "needs_image": false,
+      "review_status": "needs_review"
+    },
+    {
+      "number": 6,
+      "subject": 1,
+      "question": "다음 중 문서 작성에 사용되는 글꼴에 대한 설명으로 옳지 않은 것은?",
+      "choices": [
+        "TrueType은 고정된 픽셀 배열만으로 표현하는 비트맵 형 식이다.",
+        "비트맵은 확대 시 계단 현상이 나타날 수 있다.",
+        "설치한 글꼴은 앱의 지원 범위에서 사용한다.",
+        "벡터는 선·곡선 등의 정보를 이용한다."
+      ],
+      "answer": 1,
+      "explanation": "TrueType은 외곽선 정보를 이용하는 글꼴이며 고정 비트맵만으로 표현하지 않는다.",
+      "needs_image": false,
+      "review_status": "needs_review"
+    },
+    {
+      "number": 7,
+      "subject": 1,
+      "question": "다음 중 맞춤법 검사에 대한 설명으로 옳지 않은 것은?",
+      "choices": [
+        "잘못 입력한 단어를 찾는 데 활용한다.",
+        "지원되는 자동 고침을 사용할 수 있다.",
+        "어떤 앱과방법에서도 선택한 범위만 검사하는 것은 불가 능하다.",
+        "사전과 규칙 등을 참고하여 검사한다."
+      ],
+      "answer": 3,
+      "explanation": "맞춤법 검사 범위는 앱이 지원하면 선택 영역으로 제한할 수 있다.",
+      "needs_image": false,
+      "review_status": "needs_review"
+    },
+    {
+      "number": 8,
+      "subject": 1,
+      "question": "본문과 구분된 쪽 아래 영역에 문서 제목을 반복해 넣었다. 해당 영역은?",
+      "choices": [
+        "머리말",
+        "각주만",
+        "꼬리말",
+        "미주만"
+      ],
+      "answer": 3,
+      "explanation": "쪽 아래에 반복되는 내용은 꼬리말에 넣는다.",
+      "needs_image": false,
+      "review_status": "needs_review"
+    },
+    {
+      "number": 9,
+      "subject": 1,
+      "question": "행정업무의 운영 및 혁신에 관한 규정에 따른 문서 결재와 효력에 대한 설명으로 옳지 않은 것은?",
+      "choices": [
+        "결재만 끝나면 수신자 도달과 관계없이 언제나 효력이 발 생한다.",
+        "결재권자의 서명 방식 결재로 문서가 성립한다.",
+        "문서의 성립과 효력 발생은 구분한다.",
+        "내용이 중요한 대결 문서는 사후에 보고한다."
+      ],
+      "answer": 1,
+      "explanation": "문서의 성립과 효력 발생은 구별되며, 일반적으로 효력 발생에는 수신자 도달이 관련된다.",
+      "needs_image": false,
+      "review_status": "needs_review"
+    },
+    {
+      "number": 10,
+      "subject": 1,
+      "question": "다음 중 워드프로세서에서 사용되는 키의 설명으로 잘못된 것은?",
+      "choices": [
+        "기능 키는 미리 지정된 명령 등에 사용된다.",
+        "Caps Lock은 어떤 환경에서도 반드시 대문자가 기본값 이다.",
+        "Alt는 다른 키와 조합하여 명령을 실행하는 데 사용된다.",
+        "Delete는 삭제 작업에 사용된다."
+      ],
+      "answer": 2,
+      "explanation": "Caps Lock은 대소문자 입력 상태를 전환하며 모든 환경에서 반드시 대문자가 기본인 것은 아니다.",
+      "needs_image": false,
+      "review_status": "needs_review"
+    },
+    {
+      "number": 11,
+      "subject": 1,
+      "question": "다음 중 워드프로세서 용어의 설명으로 옳지 않은 것은?",
+      "choices": [
+        "마진은 쪽의 여백과 관련된다.",
+        "자동 줄 바꿈은 줄 끝에서 표시를 다음 행으로 이어 주 는 동작과 관련된다.",
+        "저장은 어떤 환경에서도 RAM에만 내용을 남기는 것과 완전히 같다.",
+        "병합은 자료를 합치는 기능과 관련된다."
+      ],
+      "answer": 3,
+      "explanation": "저장은 일반적으로 내용을 저장장치의 파일로 기록하는 것이며 RAM에만 남기는 것과 다르다.",
+      "needs_image": false,
+      "review_status": "needs_review"
+    },
+    {
+      "number": 12,
+      "subject": 1,
+      "question": "다음 중 용지의 종류에 대한 설명으로 가장 거리가 먼 것 은?",
+      "choices": [
+        "A계열과 B계열 등의 규격이 있다.",
+        "규격과 프린터의 지원 여부를 확인한다.",
+        "같은 번호의 A계열은 언제나 B계열보다 크다.",
+        "낱장 용지는 잉크젯·레이저 프린터 등에 사용한다."
+      ],
+      "answer": 3,
+      "explanation": "같은 번호에서 B계열 용지는 A계열보다 크다.",
+      "needs_image": false,
+      "review_status": "needs_review"
+    },
+    {
+      "number": 13,
+      "subject": 1,
+      "question": "다음 중 KS X 1001 완성형 한글 코드에 대한 설명으로 옳 지 않은 것은?",
+      "choices": [
+        "완성된 문자에 코드 값을 배정한다.",
+        "코드표에 지정된 범위의 문자를 표현한다.",
+        "조합형의 표현 원리와 구별한다.",
+        "오직 자음·모음·받침만 기억하고 모두 조합하여 표현하는 방식이다."
+      ],
+      "answer": 4,
+      "explanation": "완성형은 완성된 문자에 코드를 배정하며 자모를 조합해 표현하는 방식과 구별된다.",
+      "needs_image": false,
+      "review_status": "needs_review"
+    },
+    {
+      "number": 14,
+      "subject": 1,
+      "question": "배치 공간을 늘릴 가능성이 있는 교정 지시끼리 연결한 것 은?",
+      "choices": [
+        "문장 삭제·줄 간격 줄이기",
+        "공백 삭제·문단 합치기",
+        "문구 삽입·줄 간격 넓히기",
+        "중복 삭제·글자 사이 붙이기"
+      ],
+      "answer": 3,
+      "explanation": "문구 삽입과 줄 간격 확대는 문서가 차지하는 공간을 늘릴 수 있다.",
+      "needs_image": false,
+      "review_status": "needs_review"
+    },
+    {
+      "number": 15,
+      "subject": 1,
+      "question": "공유 폴더에“최종”,“최종수정”,“최종수정 2”가 섞여 있다. 적절한 문서 관리 방법은?",
+      "choices": [
+        "이름이 가장 긴 파일을 무조건 승인본으로 정한다.",
+        "모든 이력을 지워 혼동의 근거를 없앤다.",
+        "수신자에게 임의 파일을 보내고 확인하지 않는다.",
+        "승인 상태·버전·수정 이력을 확인하여 기준본을 명확히 한다."
+      ],
+      "answer": 4,
+      "explanation": "승인 상태와 버전 및 이력을 확인해야 기준 문서를 식별할 수 있다.",
+      "needs_image": false,
+      "review_status": "needs_review"
+    },
+    {
+      "number": 16,
+      "subject": 1,
+      "question": "그림처럼 여러 문서에 같은 문장을 넣으려 한다. 문구를 등 록해 재사용할 기능은?",
+      "choices": [
+        "스타일",
+        "매크로",
+        "메일 머지",
+        "상용구"
+      ],
+      "answer": 4,
+      "explanation": "상용구는 자주 사용하는 문구를 등록하고 반복해서 입력하는 기능이다.",
+      "needs_image": true,
+      "review_status": "needs_review"
+    },
+    {
+      "number": 17,
+      "subject": 1,
+      "question": "다른 앱에서 작성한 개체를 문서에 연결하거나 포함하는 기 술은?",
+      "choices": [
+        "금칙 처리",
+        "장평",
+        "쪽 번호",
+        "OLE"
+      ],
+      "answer": 4,
+      "explanation": "OLE는 다른 응용 프로그램에서 만든 개체를 연결하거나 포함하는 기술이다.",
+      "needs_image": false,
+      "review_status": "needs_review"
+    },
+    {
+      "number": 18,
+      "subject": 1,
+      "question": "일반적인. ttf 파일과 가장 관련이 깊은 글꼴 형식은?",
+      "choices": [
+        "TrueType",
+        "JPEG",
+        "ASCII",
+        "PCM"
+      ],
+      "answer": 1,
+      "explanation": "ttf는 일반적으로 TrueType 글꼴 파일의 확장자이다.",
+      "needs_image": false,
+      "review_status": "needs_review"
+    },
+    {
+      "number": 19,
+      "subject": 1,
+      "question": "기한이 지난 보고가 접수되지 않았다. 적절한 처리 방법은?",
+      "choices": [
+        "보고 내용을 임의로 만들어 완료 처리한다.",
+        "기한과 관계없이 모든 기록을 삭제한다.",
+        "담당자와 진행 상태를 확인하고 필요한 요청·처리 이력 을 남긴다.",
+        "확인 없이 다른 문서를 대신 제출한다."
+      ],
+      "answer": 3,
+      "explanation": "담당자에게 진행 상황을 확인하고 요청과 처리 이력을 남겨 추적할 수 있어야 한다.",
+      "needs_image": false,
+      "review_status": "needs_review"
+    },
+    {
+      "number": 20,
+      "subject": 1,
+      "question": "“검토 후 제출”을“제출 후 검토”로 순서만 바꾸려 한다. 가 장 적절한 지시는?",
+      "choices": [
+        "문장 전체 삭제",
+        "두 낱말의 위치 교환",
+        "새 문장 삽입만",
+        "줄 간격 확대만"
+      ],
+      "answer": 2,
+      "explanation": "두 낱말의 위치를 교환하면 다른 내용은 유지하면서 순서를 바꿀 수 있다.",
+      "needs_image": false,
+      "review_status": "needs_review"
+    },
+    {
+      "number": 21,
+      "subject": 2,
+      "question": "표준 사용자 계정이 일반적으로 수행할 수 있는 작업은?",
+      "choices": [
+        "모든 사용자 폴더의 소유권을 제한 없이 변경",
+        "읽기 권한이 허용된 공유 문서 열기",
+        "관리자 승인 없이 모든 시스템 서비스 설정 변경",
+        "다른 모든 계정의 암호 강제 변경"
+      ],
+      "answer": 2,
+      "explanation": "표준 사용자도 읽기 권한이 허용된 공유 문서는 열 수 있다.",
+      "needs_image": false,
+      "review_status": "needs_review"
+    },
+    {
+      "number": 22,
+      "subject": 2,
+      "question": "Windows 11의 위젯과 가장 관련이 깊은 것은?",
+      "choices": [
+        "실행 중인 모든 프로세스의 자원 사용을 관리한다.",
+        "선택한 창을 정해진 화면 배치에 맞추어 정렬한다.",
+        "날씨 등 지원되는 정보 카드를 확인한다.",
+        "지원되는 음성 내용을 실시간 자막으로 표시한다."
+      ],
+      "answer": 3,
+      "explanation": "위젯은 날씨 등 지원되는 정보를 카드 형태로 보여준다.",
+      "needs_image": false,
+      "review_status": "needs_review"
+    },
+    {
+      "number": 23,
+      "subject": 2,
+      "question": "Windows 시스템 정보의 주된 활용은?",
+      "choices": [
+        "시스템 구성과 환경 파악",
+        "실행 프로세스의 자원 사용 확인과 작업 종료",
+        "시스템 이벤트의 오류·경고 기록 조회",
+        "드라이브의 임시 파일 정리"
+      ],
+      "answer": 1,
+      "explanation": "시스템 정보는 하드웨어와 소프트웨어 환경 등의 구성 정보를 확인하는 도구다.",
+      "needs_image": false,
+      "review_status": "needs_review"
+    },
+    {
+      "number": 24,
+      "subject": 2,
+      "question": "바로 가기의 아이콘 그림을 바꾼 결과에 대한 설명으로 옳 은 것은?",
+      "choices": [
+        "아이콘 외관 변경이며 원본 공유 권한 변경과는 다르다.",
+        "아이콘을 바꾸면 원본 파일이 해당 아이콘의 저장 폴더 로 이동한다.",
+        "아이콘을 바꾸면 공유 원본의 모든 사용자가 변경 권한 을 갖는다.",
+        "아이콘을 바꾸면 원본 문서의 파일 형식도 바뀐다."
+      ],
+      "answer": 1,
+      "explanation": "바로 가기의 아이콘 외관을 변경해도 원본 파일의 권한이나 형식은 바뀌지 않는다.",
+      "needs_image": false,
+      "review_status": "needs_review"
+    },
+    {
+      "number": 25,
+      "subject": 2,
+      "question": "휴지통의 파일을 다시 사용하려 할 때 적절한 방법은?",
+      "choices": [
+        "휴지통에 있는 파일은 복원하지 않아도 항상 삭제 전과 똑같이 실행된다.",
+        "필요성과 안전성을 확인하고 적절히 복원한다.",
+        "휴지통에서 파일 이름을 바꾸면 파일이 자동으로 원래 위치에 복원된다.",
+        "복원하면 삭제 후 바뀐 모든 프로그램 설정까지 반드시 이전으로 돌아간다."
+      ],
+      "answer": 2,
+      "explanation": "복원이 필요한 파일인지 확인한 뒤 휴지통에서 복원한다.",
+      "needs_image": false,
+      "review_status": "needs_review"
+    },
+    {
+      "number": 26,
+      "subject": 2,
+      "question": "일반 TXT 저장에 대한 설명으로 옳지 않은 것은?",
+      "choices": [
+        "모든 OLE 개체가 원래 편집 기능 그대로 항상 보존된다.",
+        "실제 저장 내용을 다시 열어 확인할 수 있다.",
+        "문자 인코딩을 확인한다.",
+        "일반 텍스트와 풍부한 문서 서식을 구분한다."
+      ],
+      "answer": 1,
+      "explanation": "TXT는 일반 텍스트 형식으로 OLE 개체와 편집 기능을 그대로 보존하지 않는다.",
+      "needs_image": false,
+      "review_status": "needs_review"
+    },
+    {
+      "number": 27,
+      "subject": 2,
+      "question": "파일과 폴더의 일반적인 관계를 바르게 설명한 것은?",
+      "choices": [
+        "파일을 폴더로 이동하면 파일 내용이 자동으로 압축된 다.",
+        "폴더 이름을 바꾸면 내부 파일의 확장명도 모두 변경된 다.",
+        "하위 폴더를 만들면 상위 폴더의 모든 파일이 해당 폴더 로 옮겨진다.",
+        "폴더는 파일과 하위 폴더를 포함할 수 있다."
+      ],
+      "answer": 4,
+      "explanation": "폴더는 파일과 하위 폴더를 포함하는 계층 구조를 제공한다.",
+      "needs_image": false,
+      "review_status": "needs_review"
+    },
+    {
+      "number": 28,
+      "subject": 2,
+      "question": "선점형 멀티태스킹을 설명한 것으로 옳은 것은?",
+      "choices": [
+        "운영체제가 CPU 사용을 다른 작업에 배분하도록 전환할 수 있다.",
+        "선점형은 한 번 설정한 작업 우선순위를 바꿀 수 없는 방식이다.",
+        "앱을 하나 실행하면 종료할 때까지 다른 앱에 CPU를 배 분할 수 없다.",
+        "각 작업이 자발적으로 CPU를 반납할 때만 다른 작업으 로 바꿀 수 있다."
+      ],
+      "answer": 1,
+      "explanation": "선점형에서는 운영체제가 실행 중인 작업을 중단하고 다른 작업에 CPU를 배분할 수 있다.",
+      "needs_image": false,
+      "review_status": "needs_review"
+    },
+    {
+      "number": 29,
+      "subject": 2,
+      "question": "그림은 Windows 11에서 최대화 버튼에 마우스를 올렸을 때 나타나는 배치 선택판의 일부이다. 두 문서를 나란히 정 렬할 때 사용하는 이 기능은?",
+      "choices": [
+        "클립보드 기록",
+        "라이브 캡션",
+        "스냅 레이아웃",
+        "위젯"
+      ],
+      "answer": 3,
+      "explanation": "스냅 레이아웃은 창을 정해진 영역에 나란히 배치하는 기능이다.",
+      "needs_image": true,
+      "review_status": "needs_review"
+    },
+    {
+      "number": 30,
+      "subject": 2,
+      "question": "드라이브 오류 검사에 대한 설명으로 옳지 않은 것은?",
+      "choices": [
+        "파일 시스템 오류 등을 확인하는 데 사용한다.",
+        "중요 자료의 백업 상태를 확인하는 것이 좋다.",
+        "물리적 고장을 모두 복구할 수 있다고 보장하지 않는다.",
+        "어떤 드라이브 오류 검사든 모든 바이러스 치료를 자동 으로 포함한다."
+      ],
+      "answer": 4,
+      "explanation": "드라이브 오류 검사가 모든 바이러스를 치료하는 것은 아니다.",
+      "needs_image": false,
+      "review_status": "needs_review"
+    },
+    {
+      "number": 31,
+      "subject": 2,
+      "question": "TXT를 더블 클릭했을 때 사용할 앱을 지정하려 한다. 필요 한 설정은?",
+      "choices": [
+        "파일 이름 확장명의 표시 여부",
+        "해당 파일 형식의 기본 앱",
+        "탐색기의 기본 보기 방식",
+        "폴더의 읽기 전용 속성"
+      ],
+      "answer": 2,
+      "explanation": "파일 형식별 기본 앱 설정으로 TXT를 열 프로그램을 지정한다.",
+      "needs_image": false,
+      "review_status": "needs_review"
+    },
+    {
+      "number": 32,
+      "subject": 2,
+      "question": "소리를 듣기 어려운 사용자가 지원되는 음성 내용을 문자로 확인하도록 돕는 기능과 가장 관련된 것은?",
+      "choices": [
+        "필터 키",
+        "접근성의 자막 기능",
+        "토글 키",
+        "텍스트 커서 표시"
+      ],
+      "answer": 2,
+      "explanation": "접근성 자막 기능은 지원되는 음성을 문자로 표시한다.",
+      "needs_image": false,
+      "review_status": "needs_review"
+    },
+    {
+      "number": 33,
+      "subject": 2,
+      "question": "Windows 11 바탕 화면과 작업 공간에 대한 설명으로 옳지 않은 것은?",
+      "choices": [
+        "바로 가기만 지우면 실제 앱과 모든 자료가 반드시 제거 된다.",
+        "앱의 실행과 창 전환에 작업 표시줄을 활용할 수 있다.",
+        "바로 가기와 실제 파일·앱은 구분한다.",
+        "지원되는 창 배치 기능을 사용할 수 있다."
+      ],
+      "answer": 1,
+      "explanation": "바로 가기를 삭제해도 일반적으로 연결된 원본 앱이나 파일은 삭제되지 않는다.",
+      "needs_image": false,
+      "review_status": "needs_review"
+    },
+    {
+      "number": 34,
+      "subject": 2,
+      "question": "음성 녹음과 미디어 재생에 대한 설명으로 적절한 것은?",
+      "choices": [
+        "출력 음량을 낮추면 원본 음원 파일도 낮은 음량으로 다 시 저장된다.",
+        "모든 재생 앱은 지원 형식과 관계없이 같은 편집 기능을 제공한다.",
+        "녹음 앱을 닫으면 저장하지 않은 녹음도 모든 버전에서 반드시 파일로 보존된다.",
+        "앱별 지원 기능과 저장·재생 형식을 확인한다."
+      ],
+      "answer": 4,
+      "explanation": "재생과 편집 기능은 앱과 지원 형식에 따라 다르므로 확인해야 한다.",
+      "needs_image": false,
+      "review_status": "needs_review"
+    },
+    {
+      "number": 35,
+      "subject": 2,
+      "question": "일반적인 인터넷 통신과 가장 관련이 깊은 프로토콜 체계 는?",
+      "choices": [
+        "NetBEUI",
+        "IPX/SPX",
+        "TCP/IP",
+        "AppleTalk"
+      ],
+      "answer": 3,
+      "explanation": "TCP/IP는 인터넷에서 사용되는 대표적인 통신 프로토콜 체계다.",
+      "needs_image": false,
+      "review_status": "needs_review"
+    },
+    {
+      "number": 36,
+      "subject": 2,
+      "question": "파일을 다른 드라이브로 이동하도록 명시하려 한다. 적절한 조작은?",
+      "choices": [
+        "Ctrl을 누른 채 드래그",
+        "Ctrl+Shift를 누른 채 드래그",
+        "Alt를 누른 채 드래그",
+        "Shift를 누른 채 드래그"
+      ],
+      "answer": 4,
+      "explanation": "Windows에서 Shift를 누른 채 다른 드라이브로 드래그하면 이동을 지정할 수 있다.",
+      "needs_image": false,
+      "review_status": "needs_review"
+    },
+    {
+      "number": 37,
+      "subject": 2,
+      "question": "신호를 재생하여 전달 거리를 늘리는 장치와 가장 직접적으 로 관련된 것은?",
+      "choices": [
+        "게이트웨이",
+        "라우터",
+        "리피터",
+        "브리지"
+      ],
+      "answer": 3,
+      "explanation": "리피터는 신호를 재생해 전달 거리를 늘린다.",
+      "needs_image": false,
+      "review_status": "needs_review"
+    },
+    {
+      "number": 38,
+      "subject": 2,
+      "question": "여러 프린터가 설치된 PC에서 인쇄하려 한다. 적절한 방법 은?",
+      "choices": [
+        "프린터 이름이 같으면 연결 포트와 장치 상태는 확인할 필요가 없다.",
+        "인쇄할 장치와 지원 설정을 확인한다.",
+        "기본 프린터가 있으면 다른 프린터를 선택하여 출력할 수 없다.",
+        "어떤 프린터를 선택해도 지원하는 해상도와 양면 인쇄 옵션은 항상 같다."
+      ],
+      "answer": 2,
+      "explanation": "출력할 프린터와 장치가 지원하는 인쇄 설정을 확인해야 한다.",
+      "needs_image": false,
+      "review_status": "needs_review"
+    },
+    {
+      "number": 39,
+      "subject": 2,
+      "question": "파일의 확장명이 숨겨져 있다. 적절한 확인 방법은?",
+      "choices": [
+        "숨긴 항목 표시를 켜면 확장명 표시 설정과 관계없이 모 든 확장명이 보인다.",
+        "자세히 보기의 수정 날짜 열을 켜면 모든 확장명이 자동 표시된다.",
+        "확장명이 보이지 않으면 파일 내용을 추정하여 새 확장 명을 붙인다.",
+        "탐색기의 파일 확장명 표시 설정을 확인한다."
+      ],
+      "answer": 4,
+      "explanation": "파일 탐색기의 파일 확장명 표시 설정으로 확장명을 확인할 수 있다.",
+      "needs_image": false,
+      "review_status": "needs_review"
+    },
+    {
+      "number": 40,
+      "subject": 2,
+      "question": "시스템 복원에 대한 설명으로 옳지 않은 것은?",
+      "choices": [
+        "삭제된 모든 개인 파일을 언제나 완벽히 복구한다.",
+        "지원되는 복원 지점을 이용해 시스템 상태를 되돌리는 데 활용한다.",
+        "중요한 개인 파일의 백업과는 구분한다.",
+        "사용 가능한 복원 지점과 적용 영향을 확인한다."
+      ],
+      "answer": 1,
+      "explanation": "시스템 복원은 시스템 상태를 되돌리는 기능이며 모든 개인 파일을 복구하는 백업이 아니다.",
+      "needs_image": false,
+      "review_status": "needs_review"
+    },
+    {
+      "number": 41,
+      "subject": 3,
+      "question": "실제 장면을 촬영한 후, 화면에서 등장하는 캐릭터나 물체 의 윤곽선을 추적하여 애니메이션의 기본형을 만들고, 여기 에 수작업으로 컬러를 입히거나 형태를 변형시켜 사용하는 애니메이션 기법을 무엇이라고 하는가?",
+      "choices": [
+        "모핑(Morphing)",
+        "포깅(Fogging)",
+        "로토스코핑(Rotoscopind)",
+        "클레이메이션(Claymation)"
+      ],
+      "answer": 3,
+      "explanation": "로토스코핑은 촬영 영상의 윤곽을 추적해 애니메이션을 만드는 기법이다.",
+      "needs_image": false,
+      "review_status": "needs_review"
+    },
+    {
+      "number": 42,
+      "subject": 3,
+      "question": "UNIX 계열 운영체제의 일반적인 특징으로 적절한 것은?",
+      "choices": [
+        "어떤 경우에도 한 사용자만 사용할 수 있다.",
+        "파일과 폴더를 계층적으로 관리할 수 없다.",
+        "다중 사용자·다중 작업을 지원하는 구조와 관련된다.",
+        "메모리 관리 기능을 가질 수 없다."
+      ],
+      "answer": 3,
+      "explanation": "UNIX 계열은 다중 사용자와 다중 작업을 지원하는 운영체제 구조와 관련된다.",
+      "needs_image": false,
+      "review_status": "needs_review"
+    },
+    {
+      "number": 43,
+      "subject": 3,
+      "question": "운영체제의 역할로 옳은 것은?",
+      "choices": [
+        "프로세스와 메모리 등의 자원을 관리한다.",
+        "모든 장치의 물리적 수리를 직접 한다.",
+        "모든 문서의 사실 오류를 자동으로 고친다.",
+        "모든 프로그램을 무조건 같은 속도로 만든다."
+      ],
+      "answer": 1,
+      "explanation": "운영체제는 프로세스, 메모리, 장치 등 컴퓨터 자원을 관리한다.",
+      "needs_image": false,
+      "review_status": "needs_review"
+    },
+    {
+      "number": 44,
+      "subject": 3,
+      "question": "CPU 성능 비교에 대한 설명으로 옳지 않은 것은?",
+      "choices": [
+        "작업과 구조를 함께 고려한다.",
+        "코어 수와 클럭 등이 영향을 줄 수 있다.",
+        "여러 CPU를 쓰면 어떤 작업에서도 반드시 단일 CPU보 다 느리다.",
+        "조건을 맞춘 성능 시험을 참고한다."
+      ],
+      "answer": 3,
+      "explanation": "여러 CPU의 성능은 작업과 구조에 따라 달라지므로 항상 느리다고 할 수 없다.",
+      "needs_image": false,
+      "review_status": "needs_review"
+    },
+    {
+      "number": 45,
+      "subject": 3,
+      "question": "그림에 표시한 실측 전송 속도 중 가장 빠른 것은? 단, 1Gbps=1000Mbps이다.",
+      "choices": [
+        "C",
+        "A",
+        "B",
+        "D"
+      ],
+      "answer": 1,
+      "explanation": "원본 정답은 C이다. 각 속도를 같은 단위로 환산해 비교해야 하며, 그림이 필요하다.",
+      "needs_image": true,
+      "review_status": "needs_review"
+    },
+    {
+      "number": 46,
+      "subject": 3,
+      "question": "그림의 A와 B에 해당하는 것을 순서대로 고른 것은?",
+      "choices": [
+        "기억장치 버퍼·연산장치",
+        "프로그램 카운터·제어장치",
+        "제어장치·연산장치",
+        "연산장치·기억장치 버퍼"
+      ],
+      "answer": 2,
+      "explanation": "원본 정답은 프로그램 카운터와 제어장치이다. A와 B의 위치를 확인하려면 원본 그림이 필요하다.",
+      "needs_image": true,
+      "review_status": "needs_review"
+    },
+    {
+      "number": 47,
+      "subject": 3,
+      "question": "다음 중 보안 관련 용어에 대한 설명으로 옳지 않은 것은?",
+      "choices": [
+        "웜은 스스로 확산할 수 있는 악성코드이다.",
+        "전자서명은 신원·무결성 확인 등에 활용된다.",
+        "불법 침입은 정보보안 위협이다.",
+        "트로이목마는 외부 침입을 막는 방화벽과 완전히 같은 프로그램이다."
+      ],
+      "answer": 4,
+      "explanation": "트로이목마는 정상 프로그램인 것처럼 위장한 악성코드로 방화벽과 다르다.",
+      "needs_image": false,
+      "review_status": "needs_review"
+    },
+    {
+      "number": 48,
+      "subject": 3,
+      "question": "다음 중 네트워크를 통해 전송되는 데이터에 대한 위험 요 소를 막기 위하여 제공되어야 할 보안 서비스가 아닌 것은?",
+      "choices": [
+        "기밀성",
+        "원격접속",
+        "무결성",
+        "인증"
+      ],
+      "answer": 2,
+      "explanation": "기밀성, 무결성, 인증은 보안 서비스와 관련되고 원격접속은 접속 방식이다.",
+      "needs_image": false,
+      "review_status": "needs_review"
+    },
+    {
+      "number": 49,
+      "subject": 3,
+      "question": "전통적인 마스크 ROM에 대한 설명으로 옳은 것은?",
+      "choices": [
+        "전원이 꺼지면 모든 내용이 반드시 사라진다.",
+        "모든 문서의 임시 연산 결과를 매번 덮어쓰는 RAM과 완 전히 같다.",
+        "CPU 내부의 범용 레지스터만을 뜻한다.",
+        "전원이 꺼져도 내용이 유지되며 사용자가 일반 RAM처럼 수시로 쓰는 장치가 아니다."
+      ],
+      "answer": 4,
+      "explanation": "마스크 ROM은 비휘발성으로 일반 RAM처럼 사용자가 수시로 내용을 변경하지 않는다.",
+      "needs_image": false,
+      "review_status": "needs_review"
+    },
+    {
+      "number": 50,
+      "subject": 3,
+      "question": "다음 중 데이터 전송기술에 대한 설명으로 옳지 않은 것은?",
+      "choices": [
+        "리피터는 신호 재생에 활용한다.",
+        "증폭은 아날로그 신호 수준과 관련된다.",
+        "데이터 전송 속도의 일반 단위는 MIPS이다.",
+        "모뎀은 변조·복조 기능과 관련된다."
+      ],
+      "answer": 3,
+      "explanation": "MIPS는 초당 명령 실행량과 관련된 단위이며 데이터 전송률은 보통 bps로 표시한다.",
+      "needs_image": false,
+      "review_status": "needs_review"
+    },
+    {
+      "number": 51,
+      "subject": 3,
+      "question": "웹 문서·자료 표현의 마크업 언어로 가장 적절한 것은?",
+      "choices": [
+        "HTML",
+        "APL만",
+        "기계어만",
+        "어셈블리어만"
+      ],
+      "answer": 1,
+      "explanation": "HTML은 웹 문서의 구조를 표현하는 마크업 언어다.",
+      "needs_image": false,
+      "review_status": "needs_review"
+    },
+    {
+      "number": 52,
+      "subject": 3,
+      "question": "기본적인 단순 링 구조에서 한 연결 구간이 끊어졌다. 적절 한 설명은?",
+      "choices": [
+        "우회 설계가 없으면 전체 통신에 영향을 줄 수 있다.",
+        "어떤 구조에서도 반드시 영향이 전혀 없다.",
+        "모든 파일이 자동으로 복제된다.",
+        "장애가 나면 모든 노드의 CPU가 물리적으로 교체된다."
+      ],
+      "answer": 1,
+      "explanation": "단순 링에서 연결이 끊어지면 우회 경로가 없는 경우 전체 통신에 영향을 줄 수 있다.",
+      "needs_image": false,
+      "review_status": "needs_review"
+    },
+    {
+      "number": 53,
+      "subject": 3,
+      "question": "다음 중 인터넷 전송 계층의 비연결형 프로토콜은?",
+      "choices": [
+        "ICMP",
+        "UDP",
+        "ARP",
+        "HTML"
+      ],
+      "answer": 2,
+      "explanation": "UDP는 연결 설정 없이 데이터그램을 전달하는 전송 계층 프로토콜이다.",
+      "needs_image": false,
+      "review_status": "needs_review"
+    },
+    {
+      "number": 54,
+      "subject": 3,
+      "question": "다음 중 초기 형태가 저장 프로그램 방식이 아닌 것으로 구 분되는 것은?",
+      "choices": [
+        "EDSAC",
+        "UNIVAC I",
+        "EDVAC",
+        "초기 ENIAC"
+      ],
+      "answer": 4,
+      "explanation": "초기 ENIAC은 배선과 스위치 설정으로 프로그램을 구성했으며 초기 형태는 저장 프로그램 방식이 아니었다.",
+      "needs_image": false,
+      "review_status": "needs_review"
+    },
+    {
+      "number": 55,
+      "subject": 3,
+      "question": "다음 중 그래픽 파일 형식에 대한 설명으로 옳지 않은 것 은?",
+      "choices": [
+        "일반적인 GIF의 한 프레임은 24비트 트루컬러 전체를 색상 표 제한 없이 표현한다.",
+        "GIF는 애니메이션을 지원할 수 있다.",
+        "JPEG는 일반적인 정지 영상 형식이다.",
+        "JPEG는 웹 이미지에 사용된다."
+      ],
+      "answer": 1,
+      "explanation": "일반적인 GIF의 한 프레임은 색상표를 사용하며 최대 256색으로 제한된다.",
+      "needs_image": false,
+      "review_status": "needs_review"
+    },
+    {
+      "number": 56,
+      "subject": 3,
+      "question": "펌웨어 업데이트 직후 부팅 장애가 생겼다. 적절한 우선 점 검은?",
+      "choices": [
+        "이유 없이 그래픽 카드를 반드시 폐기",
+        "업데이트 대상·적용 절차·오류와 공식 복구 방법 확인",
+        "모든 사용자 파일의 무조건 삭제",
+        "모니터 색온도만 변경"
+      ],
+      "answer": 2,
+      "explanation": "업데이트 대상과 절차, 오류 내용 및 제조사의 복구 방법을 먼저 확인한다.",
+      "needs_image": false,
+      "review_status": "needs_review"
+    },
+    {
+      "number": 57,
+      "subject": 3,
+      "question": "아날로그 컴퓨터의 주요 처리 특성과 가장 관련이 깊은 것 은?",
+      "choices": [
+        "연속량과 증폭기 기반 연산",
+        "이산 비트만의 논리 게이트 처리로 한정",
+        "문서의 문자 정렬만",
+        "인터넷 주소의 문자 표시만"
+      ],
+      "answer": 1,
+      "explanation": "아날로그 컴퓨터는 전압 같은 연속량을 이용해 계산하며 증폭기 기반 연산을 사용할 수 있다.",
+      "needs_image": false,
+      "review_status": "needs_review"
+    },
+    {
+      "number": 58,
+      "subject": 3,
+      "question": "다음 중 컴퓨터 하드디스크에 대한 설명으로 옳지 않은 것 은?",
+      "choices": [
+        "트랙은 기록 면의 동심원 경로와 관련된다.",
+        "섹터는 트랙의 구획과 관련된다.",
+        "헤드는 자료 읽기·쓰기에 사용된다.",
+        "클러스터는 언제나 여러 기록 면의 같은 반경 트랙 집합 만을 뜻한다."
+      ],
+      "answer": 4,
+      "explanation": "여러 기록 면에서 같은 반경의 트랙 집합은 실린더이고 클러스터는 파일시스템의 할당 단위다.",
+      "needs_image": false,
+      "review_status": "needs_review"
+    },
+    {
+      "number": 59,
+      "subject": 3,
+      "question": "RAID에 대한 설명으로 옳지 않은 것은?",
+      "choices": [
+        "여러 디스크를 조합하여 구성할 수 있다.",
+        "어떤 RAID든 실수 삭제·악성코드까지 포함한 완전한 백 업을 항상 제공한다.",
+        "수준에 따라 중복이나 성능 특성이 다르다.",
+        "RAID 0은 데이터 중복을 제공하지 않는다."
+      ],
+      "answer": 2,
+      "explanation": "RAID는 실수 삭제나 악성코드에 대한 독립적인 백업을 대신하지 못한다.",
+      "needs_image": false,
+      "review_status": "needs_review"
+    },
+    {
+      "number": 60,
+      "subject": 3,
+      "question": "다음 중 JAVA의 특징과 거리가 먼 것은?",
+      "choices": [
+        "객체지향 기능을 제공한다.",
+        "바이트코드와 JVM 실행 환경이 관련된다.",
+        "라이브러리와 환경의 호환성을 확인한다.",
+        "실행 환경이나 호환 조건 없이 어떤 기계에서든 동일 바 이너리를 직접 실행한다."
+      ],
+      "answer": 4,
+      "explanation": "Java 바이트코드는 JVM을 통해 실행되며 실제 실행에는 JVM과 라이브러리 등의 호환 조건이 필요하다.",
+      "needs_image": false,
+      "review_status": "needs_review"
+    }
+  ]
+}
