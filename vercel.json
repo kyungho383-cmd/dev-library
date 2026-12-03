@@ -1,0 +1,84 @@
+{
+  "redirects": [
+    {
+      "source": "/understanding-squid.html",
+      "destination": "/docs/%EA%B3%BC%ED%95%99%EC%84%9C%EC%A0%81/%EC%98%A4%EC%A7%95%EC%96%B4%20%EC%9D%B4%ED%95%B4/index.html",
+      "permanent": true
+    },
+    {
+      "source": "/understanding-octopus.html",
+      "destination": "/docs/%EA%B3%BC%ED%95%99%EC%84%9C%EC%A0%81/%EB%AC%B8%EC%96%B4%20%EC%9D%B4%ED%95%B4/index.html",
+      "permanent": true
+    },
+    {
+      "source": "/understanding-tiger.html",
+      "destination": "/docs/%EA%B3%BC%ED%95%99%EC%84%9C%EC%A0%81/%ED%98%B8%EB%9E%91%EC%9D%B4%20%EC%9D%B4%ED%95%B4/index.html",
+      "permanent": true
+    },
+    {
+      "source": "/understanding-shark.html",
+      "destination": "/docs/%EA%B3%BC%ED%95%99%EC%84%9C%EC%A0%81/%EC%83%81%EC%96%B4%20%EC%9D%B4%ED%95%B4/index.html",
+      "permanent": true
+    },
+    {
+      "source": "/understanding-whale.html",
+      "destination": "/docs/%EA%B3%BC%ED%95%99%EC%84%9C%EC%A0%81/%EA%B3%A0%EB%9E%98%20%EC%9D%B4%ED%95%B4/index.html",
+      "permanent": true
+    },
+    {
+      "source": "/understanding-dolphin.html",
+      "destination": "/docs/%EA%B3%BC%ED%95%99%EC%84%9C%EC%A0%81/%EB%8F%8C%EA%B3%A0%EB%9E%98%20%EC%9D%B4%ED%95%B4/index.html",
+      "permanent": true
+    },
+    {
+      "source": "/understanding-jellyfish.html",
+      "destination": "/docs/%EA%B3%BC%ED%95%99%EC%84%9C%EC%A0%81/%ED%95%B4%ED%8C%8C%EB%A6%AC%20%EC%9D%B4%ED%95%B4/index.html",
+      "permanent": true
+    },
+    {
+      "source": "/understanding-penguin.html",
+      "destination": "/docs/%EA%B3%BC%ED%95%99%EC%84%9C%EC%A0%81/%ED%8E%AD%EA%B7%84%20%EC%9D%B4%ED%95%B4/index.html",
+      "permanent": true
+    },
+    {
+      "source": "/understanding-crocodile.html",
+      "destination": "/docs/%EA%B3%BC%ED%95%99%EC%84%9C%EC%A0%81/%EC%95%85%EC%96%B4%20%EC%9D%B4%ED%95%B4/index.html",
+      "permanent": true
+    },
+    {
+      "source": "/understanding-turtle.html",
+      "destination": "/docs/%EA%B3%BC%ED%95%99%EC%84%9C%EC%A0%81/%EA%B1%B0%EB%B6%81%EC%9D%B4%20%EC%9D%B4%ED%95%B4/index.html",
+      "permanent": true
+    },
+    {
+      "source": "/understanding-frog.html",
+      "destination": "/docs/%EA%B3%BC%ED%95%99%EC%84%9C%EC%A0%81/%EA%B0%9C%EA%B5%AC%EB%A6%AC%20%EC%9D%B4%ED%95%B4/index.html",
+      "permanent": true
+    },
+    {
+      "source": "/understanding-butterfly.html",
+      "destination": "/docs/%EA%B3%BC%ED%95%99%EC%84%9C%EC%A0%81/%EB%82%98%EB%B9%84%20%EC%9D%B4%ED%95%B4/index.html",
+      "permanent": true
+    },
+    {
+      "source": "/understanding-ant.html",
+      "destination": "/docs/%EA%B3%BC%ED%95%99%EC%84%9C%EC%A0%81/%EA%B0%9C%EB%AF%B8%20%EC%9D%B4%ED%95%B4/index.html",
+      "permanent": true
+    },
+    {
+      "source": "/understanding-rhinoceros-beetle.html",
+      "destination": "/docs/%EA%B3%BC%ED%95%99%EC%84%9C%EC%A0%81/%EC%9E%A5%EC%88%98%ED%92%8D%EB%8E%85%EC%9D%B4%20%EC%9D%B4%ED%95%B4/index.html",
+      "permanent": true
+    },
+    {
+      "source": "/understanding-dinosaur.html",
+      "destination": "/docs/%EA%B3%BC%ED%95%99%EC%84%9C%EC%A0%81/%EA%B3%B5%EB%A3%A1%20%EC%9D%B4%ED%95%B4/index.html",
+      "permanent": true
+    },
+    {
+      "source": "/cinderella.html",
+      "destination": "/docs/%EB%AC%B8%ED%95%99%EC%84%9C%EC%A0%81/%EC%8B%A0%EB%8D%B0%EB%A0%90%EB%9D%BC/index.html",
+      "permanent": true
+    }
+  ]
+}
