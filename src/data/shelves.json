@@ -252,5 +252,321 @@
       "cover": null,
       "credit": null
     }
+  ],
+  "art-books": [
+    {
+      "href": "docs/예술서적/미술용품은 뭐가 있을까/index.html",
+      "search": "",
+      "title": "미술용품은 뭐가 있을까?",
+      "description": "아이와 함께 그림과 만들기에 쓰는 도구를 알아봐요.",
+      "status": "책 읽기",
+      "icon": "🎨",
+      "cover": null,
+      "credit": null
+    }
+  ],
+  "development-books": [
+    {
+      "href": null,
+      "search": "프로그래밍 언어 java 자바 javascript 자바스크립트 python 파이썬",
+      "title": "프로그래밍 언어",
+      "description": "Java, JavaScript, Python 등",
+      "status": "자료 준비 중",
+      "icon": "⌨",
+      "cover": null,
+      "credit": null
+    },
+    {
+      "href": null,
+      "search": "백엔드 spring 스프링 mybatis api",
+      "title": "백엔드",
+      "description": "Spring Boot, MyBatis, API 등",
+      "status": "자료 준비 중",
+      "icon": "⚙",
+      "cover": null,
+      "credit": null
+    },
+    {
+      "href": null,
+      "search": "프론트엔드 html css javascript 자바스크립트",
+      "title": "프론트엔드",
+      "description": "HTML, CSS, JavaScript 등",
+      "status": "자료 준비 중",
+      "icon": "▧",
+      "cover": null,
+      "credit": null
+    },
+    {
+      "href": null,
+      "search": "데이터베이스 sql mysql postgresql oracle mssql",
+      "title": "데이터베이스",
+      "description": "MySQL, PostgreSQL, SQL 등",
+      "status": "자료 준비 중",
+      "icon": "▤",
+      "cover": null,
+      "credit": null
+    },
+    {
+      "href": null,
+      "search": "서버 인프라 linux 리눅스 aws tomcat nas",
+      "title": "서버 · 인프라",
+      "description": "Linux, AWS, Tomcat, NAS 등",
+      "status": "자료 준비 중",
+      "icon": "☁",
+      "cover": null,
+      "credit": null
+    },
+    {
+      "href": null,
+      "search": "개발 도구 git github 깃허브 intellij vscode",
+      "title": "개발 도구",
+      "description": "Git, GitHub, IntelliJ 등",
+      "status": "자료 준비 중",
+      "icon": "✧",
+      "cover": null,
+      "credit": null
+    },
+    {
+      "href": null,
+      "search": "문제 해결 오류 에러 트러블슈팅",
+      "title": "문제 해결",
+      "description": "오류 원인과 해결 과정",
+      "status": "자료 준비 중",
+      "icon": "⌕",
+      "cover": null,
+      "credit": null
+    },
+    {
+      "href": null,
+      "search": "코드 자료실 예제 쿼리 snippets",
+      "title": "코드 자료실",
+      "description": "자주 쓰는 코드와 쿼리 예제",
+      "status": "자료 준비 중",
+      "icon": "⌘",
+      "cover": null,
+      "credit": null
+    }
+  ],
+  "general-books": [
+    {
+      "href": "development-books.html",
+      "search": "",
+      "title": "개발 서가",
+      "description": "프로그래밍, 백엔드, 프론트엔드 및 개발 지식",
+      "status": "서가 둘러보기",
+      "icon": "⌨",
+      "cover": null,
+      "credit": null
+    }
+  ],
+  "history-books": [],
+  "language-books": [],
+  "literature-books": [
+    {
+      "href": "docs/문학서적/신데렐라/index.html",
+      "search": "",
+      "title": "신데렐라",
+      "description": "마법 같은 하룻밤과 유리 구두 이야기",
+      "status": "책 읽기",
+      "icon": "👑",
+      "cover": null,
+      "credit": null
+    },
+    {
+      "href": "docs/문학서적/백설공주/index.html",
+      "search": "",
+      "title": "백설공주",
+      "description": "세계 명작 동화 · 아이와 함께 읽는 이야기",
+      "status": "책 읽기",
+      "icon": "🍎",
+      "cover": null,
+      "credit": null
+    },
+    {
+      "href": "docs/문학서적/인어공주/index.html",
+      "search": "",
+      "title": "인어공주",
+      "description": "세계 명작 동화 · 아이와 함께 읽는 이야기",
+      "status": "책 읽기",
+      "icon": "🧜‍♀️",
+      "cover": null,
+      "credit": null
+    },
+    {
+      "href": "docs/문학서적/잠자는 숲속의 공주/index.html",
+      "search": "",
+      "title": "잠자는 숲속의 공주",
+      "description": "세계 명작 동화 · 아이와 함께 읽는 이야기",
+      "status": "책 읽기",
+      "icon": "🌹",
+      "cover": null,
+      "credit": null
+    },
+    {
+      "href": "docs/문학서적/라푼젤/index.html",
+      "search": "",
+      "title": "라푼젤",
+      "description": "세계 명작 동화 · 아이와 함께 읽는 이야기",
+      "status": "책 읽기",
+      "icon": "🏰",
+      "cover": null,
+      "credit": null
+    },
+    {
+      "href": "docs/문학서적/미운 오리 새끼/index.html",
+      "search": "",
+      "title": "미운 오리 새끼",
+      "description": "세계 명작 동화 · 아이와 함께 읽는 이야기",
+      "status": "책 읽기",
+      "icon": "🦢",
+      "cover": null,
+      "credit": null
+    },
+    {
+      "href": "docs/문학서적/아기 돼지 삼형제/index.html",
+      "search": "",
+      "title": "아기 돼지 삼형제",
+      "description": "세계 명작 동화 · 아이와 함께 읽는 이야기",
+      "status": "책 읽기",
+      "icon": "🐷",
+      "cover": null,
+      "credit": null
+    },
+    {
+      "href": "docs/문학서적/빨간 모자/index.html",
+      "search": "",
+      "title": "빨간 모자",
+      "description": "세계 명작 동화 · 아이와 함께 읽는 이야기",
+      "status": "책 읽기",
+      "icon": "🧺",
+      "cover": null,
+      "credit": null
+    },
+    {
+      "href": "docs/문학서적/헨젤과 그레텔/index.html",
+      "search": "",
+      "title": "헨젤과 그레텔",
+      "description": "세계 명작 동화 · 아이와 함께 읽는 이야기",
+      "status": "책 읽기",
+      "icon": "🍬",
+      "cover": null,
+      "credit": null
+    },
+    {
+      "href": "docs/문학서적/피노키오/index.html",
+      "search": "",
+      "title": "피노키오",
+      "description": "세계 명작 동화 · 아이와 함께 읽는 이야기",
+      "status": "책 읽기",
+      "icon": "🤥",
+      "cover": null,
+      "credit": null
+    },
+    {
+      "href": "docs/문학서적/토끼와 거북이/index.html",
+      "search": "",
+      "title": "토끼와 거북이",
+      "description": "이솝 우화 · 아이와 함께 읽는 이야기",
+      "status": "책 읽기",
+      "icon": "🐢",
+      "cover": null,
+      "credit": null
+    },
+    {
+      "href": "docs/문학서적/개미와 베짱이/index.html",
+      "search": "",
+      "title": "개미와 베짱이",
+      "description": "이솝 우화 · 아이와 함께 읽는 이야기",
+      "status": "책 읽기",
+      "icon": "🐜",
+      "cover": null,
+      "credit": null
+    },
+    {
+      "href": "docs/문학서적/흥부와 놀부/index.html",
+      "search": "",
+      "title": "흥부와 놀부",
+      "description": "한국 전래동화 · 아이와 함께 읽는 이야기",
+      "status": "책 읽기",
+      "icon": "🐦",
+      "cover": null,
+      "credit": null
+    },
+    {
+      "href": "docs/문학서적/해님 달님/index.html",
+      "search": "",
+      "title": "해님 달님",
+      "description": "한국 전래동화 · 아이와 함께 읽는 이야기",
+      "status": "책 읽기",
+      "icon": "🌙",
+      "cover": null,
+      "credit": null
+    },
+    {
+      "href": "docs/문학서적/콩쥐팥쥐/index.html",
+      "search": "",
+      "title": "콩쥐팥쥐",
+      "description": "한국 전래동화 · 아이와 함께 읽는 이야기",
+      "status": "책 읽기",
+      "icon": "🌸",
+      "cover": null,
+      "credit": null
+    },
+    {
+      "href": "docs/문학서적/심청전/index.html",
+      "search": "",
+      "title": "심청전",
+      "description": "한국 고전문학 · 아이와 함께 읽는 이야기",
+      "status": "책 읽기",
+      "icon": "🌊",
+      "cover": null,
+      "credit": null
+    },
+    {
+      "href": "docs/문학서적/별주부전/index.html",
+      "search": "",
+      "title": "별주부전",
+      "description": "한국 고전문학 · 아이와 함께 읽는 이야기",
+      "status": "책 읽기",
+      "icon": "🐇",
+      "cover": null,
+      "credit": null
+    }
+  ],
+  "sports-books": [
+    {
+      "href": "docs/스포츠서적/탁구 이해/index.html",
+      "search": "",
+      "title": "탁구 이해",
+      "description": "탁구의 도구와 규칙, 회전을 함께 알아봐요.",
+      "status": "책 읽기",
+      "icon": "🏓",
+      "cover": null,
+      "credit": null
+    }
+  ],
+  "certifications": [
+    {
+      "href": "word-processor.html",
+      "search": "",
+      "title": "워드프로세서",
+      "description": "필기 기출문제와 해설을 준비하고 있어요.",
+      "status": "상세화면 보기",
+      "icon": "✎",
+      "cover": null,
+      "credit": null
+    }
+  ],
+  "word-processor": [
+    {
+      "href": "random-practice.html",
+      "search": "",
+      "title": "랜덤 문제 풀기",
+      "description": "과목별 20문제씩 무작위로 풀어보세요.",
+      "status": "문제 풀기",
+      "icon": "↻",
+      "cover": null,
+      "credit": null
+    }
   ]
 }
