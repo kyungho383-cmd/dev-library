@@ -2,6 +2,27 @@
 (() => {
  const slides=document.getElementById('slides'),prev=document.getElementById('prev'),next=document.getElementById('next');
  if(!slides||!prev||!next)return;
+ // Fit the viewport to the current chapter.
+ const pages=Array.from(slides.querySelectorAll('.chapter'));
+ let resizeFrame=0;
+ function syncHeight(){
+   cancelAnimationFrame(resizeFrame);
+   resizeFrame=requestAnimationFrame(()=>{
+     const active=pages.find(p=>!p.inert);
+     if(!active)return;
+     const height=Math.ceil(active.getBoundingClientRect().height);
+     if(height>0&&slides.style.height!==height+'px')slides.style.height=height+'px';
+   });
+ }
+ if(pages.length){
+   new MutationObserver(syncHeight).observe(slides,{subtree:true,attributes:true,attributeFilter:['inert']});
+   if('ResizeObserver' in window){const ro=new ResizeObserver(syncHeight);pages.forEach(p=>ro.observe(p));}
+   slides.addEventListener('load',syncHeight,true);
+   window.addEventListener('resize',syncHeight,{passive:true});
+   window.addEventListener('load',syncHeight);
+   if(document.fonts)document.fonts.ready.then(syncHeight);
+   syncHeight();
+ }
  // Normalize all animated reader navigation (buttons, TOC and swipe).
  const nativeScrollTo=slides.scrollTo.bind(slides);
  let animation=0;
