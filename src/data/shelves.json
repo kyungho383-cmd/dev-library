@@ -90,7 +90,8 @@
       "status": "책 읽기",
       "icon": null,
       "cover": "docs/과학서적/오징어 이해/images/cover.jpg",
-      "credit": null
+      "credit": null,
+      "classification": "490"
     },
     {
       "href": "docs/과학서적/문어 이해/index.html",
@@ -100,7 +101,8 @@
       "status": "책 읽기",
       "icon": null,
       "cover": "docs/과학서적/문어 이해/images/cover.webp",
-      "credit": null
+      "credit": null,
+      "classification": "490"
     },
     {
       "href": "docs/과학서적/호랑이 이해/index.html",
@@ -110,7 +112,8 @@
       "status": "책 읽기",
       "icon": null,
       "cover": "https://images.unsplash.com/photo-1704852154492-baad4710252e?auto=format&fit=crop&fm=jpg&ixid=NHwxMjA3fDA%3D&ixlib=rb-4.1.0&q=60&w=3000",
-      "credit": "Photo: Jack McCracken / Unsplash"
+      "credit": "Photo: Jack McCracken / Unsplash",
+      "classification": "490"
     },
     {
       "href": "docs/과학서적/상어 이해/index.html",
@@ -122,7 +125,8 @@
       "cover": "https://images.unsplash.com/photo-1667481485787-4604391358be?auto=format&fit=crop&fm=jpg&q=80&w=600&h=800",
       "credit": "Photo: Rémi METIN / Unsplash",
       "source": "https://unsplash.com/photos/a-shark-swimming-underwater-T6XI-XNdIeQ",
-      "license": "https://unsplash.com/license"
+      "license": "https://unsplash.com/license",
+      "classification": "490"
     },
     {
       "href": "docs/과학서적/고래 이해/index.html",
@@ -132,7 +136,8 @@
       "status": "책 읽기",
       "icon": "🐋",
       "cover": null,
-      "credit": null
+      "credit": null,
+      "classification": "490"
     },
     {
       "href": "docs/과학서적/돌고래 이해/index.html",
@@ -142,7 +147,8 @@
       "status": "책 읽기",
       "icon": "🐬",
       "cover": null,
-      "credit": null
+      "credit": null,
+      "classification": "490"
     },
     {
       "href": "docs/과학서적/해파리 이해/index.html",
@@ -152,7 +158,8 @@
       "status": "책 읽기",
       "icon": "🪼",
       "cover": null,
-      "credit": null
+      "credit": null,
+      "classification": "490"
     },
     {
       "href": "docs/과학서적/펭귄 이해/index.html",
@@ -162,7 +169,8 @@
       "status": "책 읽기",
       "icon": "🐧",
       "cover": null,
-      "credit": null
+      "credit": null,
+      "classification": "490"
     },
     {
       "href": "docs/과학서적/악어 이해/index.html",
@@ -172,7 +180,8 @@
       "status": "책 읽기",
       "icon": "🐊",
       "cover": null,
-      "credit": null
+      "credit": null,
+      "classification": "490"
     },
     {
       "href": "docs/과학서적/거북이 이해/index.html",
@@ -182,7 +191,8 @@
       "status": "책 읽기",
       "icon": "🐢",
       "cover": null,
-      "credit": null
+      "credit": null,
+      "classification": "490"
     },
     {
       "href": "docs/과학서적/개구리 이해/index.html",
@@ -192,7 +202,8 @@
       "status": "책 읽기",
       "icon": "🐸",
       "cover": null,
-      "credit": null
+      "credit": null,
+      "classification": "490"
     },
     {
       "href": "docs/과학서적/나비 이해/index.html",
@@ -202,7 +213,8 @@
       "status": "책 읽기",
       "icon": "🦋",
       "cover": null,
-      "credit": null
+      "credit": null,
+      "classification": "490"
     },
     {
       "href": "docs/과학서적/개미 이해/index.html",
@@ -212,7 +224,8 @@
       "status": "책 읽기",
       "icon": "🐜",
       "cover": null,
-      "credit": null
+      "credit": null,
+      "classification": "490"
     },
     {
       "href": "docs/과학서적/장수풍뎅이 이해/index.html",
@@ -222,7 +235,8 @@
       "status": "책 읽기",
       "icon": "🪲",
       "cover": null,
-      "credit": null
+      "credit": null,
+      "classification": "490"
     },
     {
       "href": "docs/과학서적/공룡 이해/index.html",
@@ -232,7 +246,8 @@
       "status": "책 읽기",
       "icon": "🦕",
       "cover": null,
-      "credit": null
+      "credit": null,
+      "classification": "450"
     },
     {
       "href": "docs/과학서적/샌드위치의 진짜 이야기/index.html",
@@ -242,7 +257,8 @@
       "status": "책 읽기",
       "icon": "🥪",
       "cover": null,
-      "credit": null
+      "credit": null,
+      "classification": "590"
     },
     {
       "href": "docs/과학서적/숫자의 탄생/index.html",
@@ -252,7 +268,8 @@
       "status": "책 읽기",
       "icon": "🔢",
       "cover": null,
-      "credit": null
+      "credit": null,
+      "classification": "410"
     }
   ],
   "art-books": [
