@@ -1,0 +1,16 @@
+import React, {useEffect,useState} from 'react';
+import {createRoot} from 'react-dom/client';
+function shuffle(a){const b=[...a];for(let i=b.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[b[i],b[j]]=[b[j],b[i]]}return b}
+function makeQueue(bank){return [1,2,3].flatMap(subject=>{const seen=new Set();return shuffle(bank.filter(x=>x.subject===subject)).filter(x=>{const key=x.question.replace(/\s+/g,'');if(seen.has(key))return false;seen.add(key);return true}).slice(0,20)})}
+function Quiz(){
+const [bank,setBank]=useState([]),[queue,setQueue]=useState([]),[idx,setIdx]=useState(0),[correct,setCorrect]=useState(0),[wrong,setWrong]=useState([]),[selected,setSelected]=useState(null),[error,setError]=useState(false);
+function start(items){setQueue(items);setIdx(0);setCorrect(0);setWrong([]);setSelected(null)}
+useEffect(()=>{let active=true;(async()=>{try{const ids=Array.from({length:12},(_,i)=>'2027'+String(i+1).padStart(2,'0')+'01');const sets=await Promise.all(ids.map(async id=>{const r=await fetch('docs/wordprocessor/'+id+'/questions.json');if(!r.ok)throw Error('load');const d=await r.json();if(!Array.isArray(d.questions))throw Error('invalid');return d.questions.filter(q=>!q.needs_image&&q.question&&Array.isArray(q.choices)&&q.choices.length===4&&q.choices.every(x=>typeof x==='string'&&x.trim())&&Number.isInteger(q.answer)&&q.answer>=1&&q.answer<=4&&[1,2,3].includes(q.subject)).map(q=>({...q,exam_id:id}))}));const all=sets.flat(),items=makeQueue(all);if(items.length!==60)throw Error('not enough');if(active){setBank(all);start(items)}}catch{if(active)setError(true)}})();return()=>{active=false}},[]);
+if(error)return <p role="status" className="error">문제 파일을 불러오지 못했어요. 잠시 후 다시 시도해 주세요.</p>;
+if(!queue.length)return <p role="status">문제를 불러오고 있어요.</p>;
+if(idx>=queue.length)return <section className="box"><div className="tag">COMPLETED</div><h2>문제 풀이를 마쳤어요</h2><p>{queue.length}문제 중 {correct}문제를 맞혔어요.</p><div className="actions">{wrong.length>0&&<button className="action secondary" onClick={()=>start([...wrong].sort((a,b)=>a.subject-b.subject))}>틀린 문제 다시 풀기</button>}<button className="action" onClick={()=>start(makeQueue(bank))}>다시 풀기</button></div></section>;
+const x=queue[idx],answered=selected!==null;
+function answer(i){if(answered)return;setSelected(i);if(i===x.answer-1)setCorrect(c=>c+1);else setWrong(w=>[...w,x])}
+return <section className="box"><div className="top"><span>{x.subject}과목 · {idx+1} / {queue.length} 문제</span><span>정답 {correct}개</span></div><div className="bar"><div style={{width:(idx/queue.length*100)+'%'}} /></div><h2>{x.question}</h2><p className="source">출처: {x.exam_id} 교사용 PDF · {x.subject}과목 {x.number}번</p><div className="options">{x.choices.map((v,i)=><button key={i} type="button" disabled={answered} className={'option'+(answered?(i===x.answer-1?' correct':i===selected?' wrong':''):'')} onClick={()=>answer(i)}><span className="num">{i+1}</span>{v}</button>)}</div>{answered&&<><div className="feedback" role="status"><strong>{selected===x.answer-1?'정답이에요!':'아쉬워요. 정답은 '+x.answer+'번이에요.'}</strong>{x.explanation||'해설 준비 중입니다.'}</div><div className="actions"><button className="action" onClick={()=>{setIdx(i=>i+1);setSelected(null)}}>{idx===queue.length-1?'결과 보기':'다음 문제'}</button></div></>}</section>
+}
+createRoot(document.getElementById('react-quiz')).render(<Quiz/>);
