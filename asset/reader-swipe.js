@@ -2,6 +2,24 @@
 (() => {
  const slides=document.getElementById('slides'),prev=document.getElementById('prev'),next=document.getElementById('next');
  if(!slides||!prev||!next)return;
+ // Normalize all animated reader navigation (buttons, TOC and swipe).
+ const nativeScrollTo=slides.scrollTo.bind(slides);
+ let animation=0;
+ slides.scrollTo=function(options,...args){
+   cancelAnimationFrame(animation);
+   slides.style.scrollSnapType='';
+   if(!options||typeof options!=='object'||options.behavior!=='smooth'||matchMedia('(prefers-reduced-motion: reduce)').matches){nativeScrollTo(options,...args);return}
+   const from=slides.scrollLeft,to=Math.max(0,Math.min(options.left??from,slides.scrollWidth-slides.clientWidth));
+   const started=performance.now();
+   slides.style.scrollSnapType='none';
+   function frame(now){
+     const p=Math.min(1,(now-started)/300),ease=1-Math.pow(1-p,3);
+     nativeScrollTo({left:from+(to-from)*ease,behavior:'instant'});
+     if(p<1)animation=requestAnimationFrame(frame);
+     else {nativeScrollTo({left:to,behavior:'instant'});slides.style.scrollSnapType='';}
+   }
+   animation=requestAnimationFrame(frame);
+ };
  let gesture=null;
  slides.addEventListener('touchstart',e=>{
    if(e.touches.length!==1){gesture=null;return}
