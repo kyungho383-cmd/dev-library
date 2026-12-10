@@ -1,0 +1,256 @@
+{
+  "home": [
+    {
+      "href": "certifications.html",
+      "search": "자격증 워드프로세서 필기 기출문제",
+      "title": "자격증",
+      "description": "워드프로세서 및 자격증 기출문제",
+      "status": "서가 둘러보기",
+      "icon": "✎",
+      "cover": null,
+      "credit": null
+    },
+    {
+      "href": "science-books.html",
+      "search": "과학 서가 과학책 물리 화학 생물 지구과학 우주 천문 과학 서적",
+      "title": "과학 서가",
+      "description": "우주, 자연, 생명과 과학 이야기",
+      "status": "서가 둘러보기",
+      "icon": "⚛",
+      "cover": null,
+      "credit": null
+    },
+    {
+      "href": "literature-books.html",
+      "search": "문학 서가 문학책 소설 시 동화 에세이 이야기 문학 서적",
+      "title": "문학 서가",
+      "description": "소설, 시, 동화와 다양한 이야기",
+      "status": "서가 둘러보기",
+      "icon": "📖",
+      "cover": null,
+      "credit": null
+    },
+    {
+      "href": "general-books.html",
+      "search": "총류 서가 지식 일반 백과사전 상식 잡학 개발 서가 개발책 프로그래밍 언어 java 자바 javascript 자바스크립트 python 파이썬 백엔드 spring 스프링 mybatis api 프론트엔드 html css 데이터베이스 sql mysql postgresql oracle mssql 서버 인프라 linux 리눅스 aws tomcat nas 개발 도구 git github 깃허브 intellij vscode 문제 해결 오류 에러 트러블슈팅 코드 자료실 예제 쿼리 snippets 총류 서적 개발 서적",
+      "title": "총류 서가",
+      "description": "컴퓨터와 개발, 백과사전, 지식 일반",
+      "status": "서가 둘러보기",
+      "icon": "📚",
+      "cover": null,
+      "credit": null
+    },
+    {
+      "href": "art-books.html",
+      "search": "예술 서가 미술, 음악, 영화, 공연과 스포츠 예술 서적",
+      "title": "예술 서가",
+      "description": "미술, 음악, 영화, 공연과 스포츠",
+      "status": "서가 둘러보기",
+      "icon": "🎨",
+      "cover": null,
+      "credit": null
+    },
+    {
+      "href": "sports-books.html",
+      "search": "스포츠 서가 운동 체육 탁구 축구 야구 농구 스포츠 서적",
+      "title": "스포츠 서가",
+      "description": "탁구, 축구, 야구 등 다양한 스포츠",
+      "status": "서가 둘러보기",
+      "icon": "🏓",
+      "cover": null,
+      "credit": null
+    },
+    {
+      "href": "language-books.html",
+      "search": "언어 서가 한국어, 영어, 외국어와 어원 언어 서적",
+      "title": "언어 서가",
+      "description": "한국어, 영어, 외국어와 어원",
+      "status": "서가 둘러보기",
+      "icon": "🔤",
+      "cover": null,
+      "credit": null
+    },
+    {
+      "href": "history-books.html",
+      "search": "역사 서가 한국사, 세계사와 역사적 인물 역사 서적",
+      "title": "역사 서가",
+      "description": "한국사, 세계사와 역사적 인물",
+      "status": "서가 둘러보기",
+      "icon": "🏛️",
+      "cover": null,
+      "credit": null
+    }
+  ],
+  "science": [
+    {
+      "href": "docs/과학서적/오징어 이해/index.html",
+      "search": "",
+      "title": "오징어 이해",
+      "description": "아이와 함께 오징어의 몸과 바닷속 생활을 알아봐요.",
+      "status": "책 읽기",
+      "icon": null,
+      "cover": "docs/과학서적/오징어 이해/images/cover.jpg",
+      "credit": null
+    },
+    {
+      "href": "docs/과학서적/문어 이해/index.html",
+      "search": "",
+      "title": "문어 이해",
+      "description": "아이와 함께 문어의 몸과 바닷속 생활을 알아봐요.",
+      "status": "책 읽기",
+      "icon": null,
+      "cover": "docs/과학서적/문어 이해/images/cover.webp",
+      "credit": null
+    },
+    {
+      "href": "docs/과학서적/호랑이 이해/index.html",
+      "search": "",
+      "title": "호랑이 이해",
+      "description": "아이와 함께 호랑이의 몸과 숲속 생활을 알아봐요.",
+      "status": "책 읽기",
+      "icon": null,
+      "cover": "https://images.unsplash.com/photo-1704852154492-baad4710252e?auto=format&fit=crop&fm=jpg&ixid=NHwxMjA3fDA%3D&ixlib=rb-4.1.0&q=60&w=3000",
+      "credit": "Photo: Jack McCracken / Unsplash"
+    },
+    {
+      "href": "docs/과학서적/상어 이해/index.html",
+      "search": "",
+      "title": "상어 이해",
+      "description": "어류 · 아이와 함께 몸의 특징과 살아가는 방법을 알아봐요.",
+      "status": "책 읽기",
+      "icon": "🦈",
+      "cover": null,
+      "credit": null
+    },
+    {
+      "href": "docs/과학서적/고래 이해/index.html",
+      "search": "",
+      "title": "고래 이해",
+      "description": "포유류 · 아이와 함께 몸의 특징과 살아가는 방법을 알아봐요.",
+      "status": "책 읽기",
+      "icon": "🐋",
+      "cover": null,
+      "credit": null
+    },
+    {
+      "href": "docs/과학서적/돌고래 이해/index.html",
+      "search": "",
+      "title": "돌고래 이해",
+      "description": "포유류 · 아이와 함께 몸의 특징과 살아가는 방법을 알아봐요.",
+      "status": "책 읽기",
+      "icon": "🐬",
+      "cover": null,
+      "credit": null
+    },
+    {
+      "href": "docs/과학서적/해파리 이해/index.html",
+      "search": "",
+      "title": "해파리 이해",
+      "description": "자포동물 · 아이와 함께 몸의 특징과 살아가는 방법을 알아봐요.",
+      "status": "책 읽기",
+      "icon": "🪼",
+      "cover": null,
+      "credit": null
+    },
+    {
+      "href": "docs/과학서적/펭귄 이해/index.html",
+      "search": "",
+      "title": "펭귄 이해",
+      "description": "조류 · 아이와 함께 몸의 특징과 살아가는 방법을 알아봐요.",
+      "status": "책 읽기",
+      "icon": "🐧",
+      "cover": null,
+      "credit": null
+    },
+    {
+      "href": "docs/과학서적/악어 이해/index.html",
+      "search": "",
+      "title": "악어 이해",
+      "description": "파충류 · 아이와 함께 몸의 특징과 살아가는 방법을 알아봐요.",
+      "status": "책 읽기",
+      "icon": "🐊",
+      "cover": null,
+      "credit": null
+    },
+    {
+      "href": "docs/과학서적/거북이 이해/index.html",
+      "search": "",
+      "title": "거북이 이해",
+      "description": "파충류 · 아이와 함께 몸의 특징과 살아가는 방법을 알아봐요.",
+      "status": "책 읽기",
+      "icon": "🐢",
+      "cover": null,
+      "credit": null
+    },
+    {
+      "href": "docs/과학서적/개구리 이해/index.html",
+      "search": "",
+      "title": "개구리 이해",
+      "description": "양서류 · 아이와 함께 몸의 특징과 살아가는 방법을 알아봐요.",
+      "status": "책 읽기",
+      "icon": "🐸",
+      "cover": null,
+      "credit": null
+    },
+    {
+      "href": "docs/과학서적/나비 이해/index.html",
+      "search": "",
+      "title": "나비 이해",
+      "description": "절지동물 · 아이와 함께 몸의 특징과 살아가는 방법을 알아봐요.",
+      "status": "책 읽기",
+      "icon": "🦋",
+      "cover": null,
+      "credit": null
+    },
+    {
+      "href": "docs/과학서적/개미 이해/index.html",
+      "search": "",
+      "title": "개미 이해",
+      "description": "절지동물 · 아이와 함께 몸의 특징과 살아가는 방법을 알아봐요.",
+      "status": "책 읽기",
+      "icon": "🐜",
+      "cover": null,
+      "credit": null
+    },
+    {
+      "href": "docs/과학서적/장수풍뎅이 이해/index.html",
+      "search": "",
+      "title": "장수풍뎅이 이해",
+      "description": "절지동물 · 아이와 함께 몸의 특징과 살아가는 방법을 알아봐요.",
+      "status": "책 읽기",
+      "icon": "🪲",
+      "cover": null,
+      "credit": null
+    },
+    {
+      "href": "docs/과학서적/공룡 이해/index.html",
+      "search": "",
+      "title": "공룡 이해",
+      "description": "고생물 · 아이와 함께 몸의 특징과 살아가는 방법을 알아봐요.",
+      "status": "책 읽기",
+      "icon": "🦕",
+      "cover": null,
+      "credit": null
+    },
+    {
+      "href": "docs/과학서적/샌드위치의 진짜 이야기/index.html",
+      "search": "",
+      "title": "샌드위치의 진짜 이야기",
+      "description": "음식의 역사 · 도박 테이블 위에서 탄생한 한 끼? 기록과 속설을 알아봐요.",
+      "status": "책 읽기",
+      "icon": "🥪",
+      "cover": null,
+      "credit": null
+    },
+    {
+      "href": "docs/과학서적/숫자의 탄생/index.html",
+      "search": "",
+      "title": "숫자의 탄생",
+      "description": "수학사 · 손가락에서 0과 인도·아라비아 숫자까지 알아봐요.",
+      "status": "책 읽기",
+      "icon": "🔢",
+      "cover": null,
+      "credit": null
+    }
+  ]
+}
