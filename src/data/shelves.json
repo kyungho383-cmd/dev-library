@@ -119,8 +119,10 @@
       "description": "어류 · 아이와 함께 몸의 특징과 살아가는 방법을 알아봐요.",
       "status": "책 읽기",
       "icon": "🦈",
-      "cover": null,
-      "credit": null
+      "cover": "https://images.unsplash.com/photo-1667481485787-4604391358be?auto=format&fit=crop&fm=jpg&q=80&w=600&h=800",
+      "credit": "Photo: Rémi METIN / Unsplash",
+      "source": "https://unsplash.com/photos/a-shark-swimming-underwater-T6XI-XNdIeQ",
+      "license": "https://unsplash.com/license"
     },
     {
       "href": "docs/과학서적/고래 이해/index.html",
