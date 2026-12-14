@@ -1,0 +1,3 @@
+# React migration
+
+Phase 2: Home and all shelf cards now use shared React components and JSON metadata, including development placeholders and empty history/language shelves. The word processor navigation card is migrated. Existing HTML page shells, KDC dialog, exam tabs, random quiz, book content, assets and original paths remain in place. Vite builds migrated pages and copies remaining static HTML, docs and asset directories. Run npm install, npm run build, npm run preview. Validate preview, search, navigation, KDC, quiz, cover display and mobile layout before merging. No full React reader or quiz rewrite yet.

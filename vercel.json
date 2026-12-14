@@ -80,5 +80,8 @@
       "destination": "/docs/%EB%AC%B8%ED%95%99%EC%84%9C%EC%A0%81/%EC%8B%A0%EB%8D%B0%EB%A0%90%EB%9D%BC/index.html",
       "permanent": true
     }
-  ]
+  ],
+  "framework": "vite",
+  "buildCommand": "npm run build",
+  "outputDirectory": "dist"
 }
