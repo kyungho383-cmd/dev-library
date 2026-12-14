@@ -33,17 +33,17 @@ const scienceGroups = [
 function ScienceShelf({items}) {
  const [group,setGroup]=useState('all');
  const [section,setSection]=useState('all');
- const groups=group==='all'?scienceGroups:scienceGroups.filter(g=>g.code===group);
  const count=code=>items.filter(x=>x.classification?.startsWith(code[0])).length;
+ const availableGroups=scienceGroups.filter(g=>count(g.code)>0);
+ const groups=group==='all'?availableGroups:availableGroups.filter(g=>g.code===group);
  return <div className="science-browser">
  <div className="science-tabs" role="group" aria-label="과학 서가 분야">
- { [['all','전체'],...scienceGroups.map(g=>[g.code,g.title])].map(([code,title])=><button type="button" key={code} aria-pressed={group===code} onClick={()=>{setGroup(code);setSection('all')}}>{title} ({code==='all'?items.length:count(code)})</button>)}
+ { [['all','전체'],...availableGroups.map(g=>[g.code,g.title])].map(([code,title])=><button type="button" key={code} aria-pressed={group===code} onClick={()=>{setGroup(code);setSection('all')}}>{title} ({code==='all'?items.length:count(code)})</button>)}
  </div>
  {groups.map(g=><section className="science-group" key={g.code}>
  <details open={group===g.code?true:undefined}><summary>{g.code} {g.title} · {count(g.code)}권 · 세부 분류 보기</summary>
- <div className="science-tabs">{g.sections.map(([code,title])=><button type="button" key={code} aria-pressed={section===code} onClick={()=>{setGroup(g.code);setSection(section===code?'all':code)}}>{code} {title} ({items.filter(x=>x.classification===code).length})</button>)}</div></details>
+ <div className="science-tabs">{g.sections.filter(([code])=>items.some(x=>x.classification===code)).map(([code,title])=><button type="button" key={code} aria-pressed={section===code} onClick={()=>{setGroup(g.code);setSection(section===code?'all':code)}}>{code} {title} ({items.filter(x=>x.classification===code).length})</button>)}</div></details>
  {g.sections.filter(([code])=>section==='all'||section===code).map(([code,title])=>{const books=items.filter(x=>x.classification===code);return books.length||section===code?<div className="science-subgroup" key={code}><h3>{code} {title} · {books.length}권</h3>{books.length?<div className="grid">{books.map(item=><BookCard key={item.href} item={item}/>)}</div>:<p>아직 등록된 도서가 없어요.</p>}</div>:null})}
- {count(g.code)===0&&section==='all'&&<p>아직 등록된 도서가 없어요.</p>}
  </section>)}
  </div>;
 }
