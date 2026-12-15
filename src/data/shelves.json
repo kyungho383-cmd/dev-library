@@ -379,7 +379,19 @@
     }
   ],
   "history-books": [],
-  "language-books": [],
+  "language-books": [
+    {
+      "href": "docs/언어서적/한중영 단어카드/index.html",
+      "search": "한국어 중국어 영어 단어 카드 병음",
+      "title": "한·중·영 단어카드",
+      "description": "한국어·중국어·영어 단어를 주제별 카드로 함께 익혀요.",
+      "status": "책 읽기",
+      "icon": "🗣️",
+      "cover": null,
+      "credit": null,
+      "classification": "700"
+    }
+  ],
   "literature-books": [
     {
       "href": "docs/문학서적/신데렐라/index.html",
